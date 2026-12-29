@@ -6,6 +6,7 @@ default_side: left
 tier: matsu
 asset_dir: assets/characters/marisa
 drive_folder_id: 1aet8eotJ4AUdIayx4yebvErZ37mFiCBx
+matsu_v1_drive_folder_id: 16gyzbeNjryyxGi9wkgLcgb0_iCNtyndr
 
 speech_style:
   core_archetype: "影の努力家・調査／理屈派"
@@ -130,7 +131,7 @@ expressions:
     mouth_closed: eating_closed.png
     mouth_open: eating_open.png
 
-# 松プラン昇格用スロット（対応ファイル配置時に自動有効化）
+# 松プラン静止画スロット（matsu_v1 15枚配備済み／op_clip は任意）
 blink: blink.png
 thumb_poses:
   point: thumb_point.png

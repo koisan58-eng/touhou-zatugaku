@@ -84,15 +84,23 @@ def test_migrated_channel_and_character_configs() -> None:
         "yuyuko": "voice_adwcn6nfcn6p",
         "youmu": "voice_99t8slxvb3ts",
     }
+    expected_matsu = {
+        "reimu": "1tICQ_s8l6KvQtW-4xlJUfbCXFzx8jKmB",
+        "marisa": "16gyzbeNjryyxGi9wkgLcgb0_iCNtyndr",
+        "yuyuko": "1csOhYqMJz8Jd9sHulA2_nvqcXaBFq2wM",
+        "youmu": "1LyafqJyjX5t6DmF0_Jk-7qXo5Am9WfEE",
+    }
     for cid, vid in expected_voices.items():
         cfg = cast[cid]
         assert cfg["voice_gemini38"]["voice_id"] == vid
         assert cfg["drive_folder_id"], f"{cid} drive_folder_id must be set"
         assert cfg["drive_folder_id"] == folders[f"characters_{cid}_id"]
-        assert "matsu_v1_drive_folder_id" not in cfg
+        assert cfg["matsu_v1_drive_folder_id"] == expected_matsu[cid]
+        assert cfg["matsu_v1_drive_folder_id"] == folders[f"{cid}_matsu_v1_id"]
         assert "base_drive_file_id" not in (cfg.get("art_spec") or {})
         assert "ibaraki_role" not in (cfg.get("speech_style") or {})
         assert (cfg.get("speech_style") or {}).get("role")
+    assert proj["audio_policy"]["mode"] == "free_primary"
 
     disclaimer = proj["compliance"]["disclaimer"]
     assert "東方Project" in disclaimer and "上海アリス幻樂団" in disclaimer

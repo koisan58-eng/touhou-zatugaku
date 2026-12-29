@@ -6,6 +6,7 @@ default_side: left
 tier: matsu
 asset_dir: assets/characters/youmu
 drive_folder_id: 1iZu07elNKuP3E94lI2aja3MdbIcxJaxY
+matsu_v1_drive_folder_id: 1LyafqJyjX5t6DmF0_Jk-7qXo5Am9WfEE
 
 speech_style:
   core_archetype: "仕事のできる生真面目な従者（誠実・実務派・直球）"
@@ -154,7 +155,7 @@ expressions:
     mouth_closed: eating_closed.png
     mouth_open: eating_open.png
 
-# 松プラン昇格用スロット（対応ファイル配置時に自動有効化）
+# 松プラン静止画スロット（matsu_v1 15枚配備済み／op_clip は任意）
 blink: blink.png
 thumb_poses:
   point: thumb_point.png

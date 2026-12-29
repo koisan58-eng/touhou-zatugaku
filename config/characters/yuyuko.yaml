@@ -6,6 +6,7 @@ default_side: right
 tier: matsu
 asset_dir: assets/characters/yuyuko
 drive_folder_id: 16EfqHpApQOPZjDZx5Tl9RH4Rtvd31uHK
+matsu_v1_drive_folder_id: 1csOhYqMJz8Jd9sHulA2_nvqcXaBFq2wM
 
 speech_style:
   core_archetype: "掴みどころはないが本質を突く主（おっとり×大人の余裕×鋭い洞察力）"
@@ -147,7 +148,7 @@ expressions:
     mouth_closed: eating_closed.png
     mouth_open: eating_open.png
 
-# 松プラン昇格用スロット（対応ファイル配置時に自動有効化）
+# 松プラン静止画スロット（matsu_v1 15枚配備済み／op_clip は任意）
 blink: blink.png
 thumb_poses:
   point: thumb_point.png

@@ -6,6 +6,7 @@ default_side: right
 tier: matsu
 asset_dir: assets/characters/reimu
 drive_folder_id: 1Cdlr59zxNa4OK3tmeq4CA8xbab9cqJY4
+matsu_v1_drive_folder_id: 1tICQ_s8l6KvQtW-4xlJUfbCXFzx8jKmB
 
 speech_style:
   core_archetype: "天才肌・直感／本質派"
@@ -135,7 +136,7 @@ expressions:
     mouth_closed: eating_closed.png
     mouth_open: eating_open.png
 
-# 松プラン昇格用スロット（対応ファイル配置時に自動有効化）
+# 松プラン静止画スロット（matsu_v1 15枚配備済み／op_clip は任意）
 blink: blink.png
 thumb_poses:
   point: thumb_point.png

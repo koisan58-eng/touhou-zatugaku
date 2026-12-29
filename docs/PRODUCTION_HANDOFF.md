@@ -27,10 +27,10 @@
 - **ルートフォルダ**（`東方雑学解説/`）: `1PCyWNxPxMcRNBf_QlBWNhFYKQenNZTvE`
   - `素材/`（ID: `1D5umd0wY723XlqyZYm8_MSIzNoj5mjRt`）
     - `characters/`（ID: `1se91EeX2_nyK994vhnUVpHEksIne2tp2`）
-      - `reimu/`（ID: `1Cdlr59zxNa4OK3tmeq4CA8xbab9cqJY4`）
-      - `marisa/`（ID: `1aet8eotJ4AUdIayx4yebvErZ37mFiCBx`）
-      - `yuyuko/`（ID: `16EfqHpApQOPZjDZx5Tl9RH4Rtvd31uHK`）
-      - `youmu/`（ID: `1iZu07elNKuP3E94lI2aja3MdbIcxJaxY`）
+      - `reimu/`（ID: `1Cdlr59zxNa4OK3tmeq4CA8xbab9cqJY4`）→ `matsu_v1/`（ID: `1tICQ_s8l6KvQtW-4xlJUfbCXFzx8jKmB`・15枚完備）
+      - `marisa/`（ID: `1aet8eotJ4AUdIayx4yebvErZ37mFiCBx`）→ `matsu_v1/`（ID: `16gyzbeNjryyxGi9wkgLcgb0_iCNtyndr`・15枚完備）
+      - `yuyuko/`（ID: `16EfqHpApQOPZjDZx5Tl9RH4Rtvd31uHK`）→ `matsu_v1/`（ID: `1csOhYqMJz8Jd9sHulA2_nvqcXaBFq2wM`・15枚完備）
+      - `youmu/`（ID: `1iZu07elNKuP3E94lI2aja3MdbIcxJaxY`）→ `matsu_v1/`（ID: `1LyafqJyjX5t6DmF0_Jk-7qXo5Am9WfEE`・15枚完備）
     - `audio/`（ID: `1Fowsr7Ea-7n8XozuVsC7BQl4JobwSGD5`）
       - `bgm/`（ID: `1KZ5ILj209J0k2lBpuI7VoiY-Liqn-yVc`）
       - `se/`（ID: `12r8ykUoBGDcMQfj16wLvNiW9vtvILtrD`）
@@ -43,17 +43,17 @@
 
 ## 3. キャスト・確定音声・立ち絵設定（確定 `voice_id` 削除・変更禁止）
 
-| ID | キャラ名 | 既定配置 | 立ち絵枠 | 確定 `voice_gemini38.voice_id` & DSP | 新 Drive フォルダ ID |
+| ID | キャラ名 | 既定配置 | 立ち絵枠（`matsu_v1/` ID） | 確定 `voice_gemini38.voice_id` & DSP | 親 Drive フォルダ ID |
 | :--- | :--- | :---: | :---: | :--- | :--- |
-| `marisa` | 霧雨魔理沙 | 左 | 松（`matsu`） | **`voice_vx0s6abcorjt`**（`Marisa_T5_RemixCalm15_b` / `ffmpeg_atempo_only`, `speed: 1.08`, `pre_gain_db: -1.0`, `-14 LUFS`） | `1aet8eotJ4AUdIayx4yebvErZ37mFiCBx` |
-| `reimu` | 博麗霊夢 | 右 | 松（`matsu`） | **`voice_czgk4e74js58`**（`Reimu_DryWitCool_D2` / `praat_change_gender`, `pitch_scale: 1.050`, `formant_shift: 1.0`, `pre_gain_db: -3.0`, `speed: 1.00`, `-14 LUFS`） | `1Cdlr59zxNa4OK3tmeq4CA8xbab9cqJY4` |
-| `youmu` | 魂魄妖夢 | 左 | 松（`matsu`） | **`voice_99t8slxvb3ts`**（`Youmu_EarnestAttendant_A` / `ffmpeg_atempo_only`, `speed: 1.00`, `pre_gain_db: -1.0`, `-14 LUFS`） | `1iZu07elNKuP3E94lI2aja3MdbIcxJaxY` |
-| `yuyuko` | 西行寺幽々子 | 右 | 松（`matsu`） | **`voice_adwcn6nfcn6p`**（`Yuyuko_E20_BreezyInsight_D1` / `ffmpeg_atempo_only`, `speed: 1.00`, `pre_gain_db: -1.0`, `-14 LUFS`） | `16EfqHpApQOPZjDZx5Tl9RH4Rtvd31uHK` |
+| `marisa` | 霧雨魔理沙 | 左 | 松（`matsu_v1`・15枚完備 / `16gyzbeNjryyxGi9wkgLcgb0_iCNtyndr`） | **`voice_vx0s6abcorjt`**（`Marisa_T5_RemixCalm15_b` / `ffmpeg_atempo_only`, `speed: 1.08`, `pre_gain_db: -1.0`, `-14 LUFS`） | `1aet8eotJ4AUdIayx4yebvErZ37mFiCBx` |
+| `reimu` | 博麗霊夢 | 右 | 松（`matsu_v1`・15枚完備 / `1tICQ_s8l6KvQtW-4xlJUfbCXFzx8jKmB`） | **`voice_czgk4e74js58`**（`Reimu_DryWitCool_D2` / `praat_change_gender`, `pitch_scale: 1.050`, `formant_shift: 1.0`, `pre_gain_db: -3.0`, `speed: 1.00`, `-14 LUFS`） | `1Cdlr59zxNa4OK3tmeq4CA8xbab9cqJY4` |
+| `youmu` | 魂魄妖夢 | 左 | 松（`matsu_v1`・15枚完備 / `1LyafqJyjX5t6DmF0_Jk-7qXo5Am9WfEE`） | **`voice_99t8slxvb3ts`**（`Youmu_EarnestAttendant_A` / `ffmpeg_atempo_only`, `speed: 1.00`, `pre_gain_db: -1.0`, `-14 LUFS`） | `1iZu07elNKuP3E94lI2aja3MdbIcxJaxY` |
+| `yuyuko` | 西行寺幽々子 | 右 | 松（`matsu_v1`・15枚完備 / `1csOhYqMJz8Jd9sHulA2_nvqcXaBFq2wM`） | **`voice_adwcn6nfcn6p`**（`Yuyuko_E20_BreezyInsight_D1` / `ffmpeg_atempo_only`, `speed: 1.00`, `pre_gain_db: -1.0`, `-14 LUFS`） | `16EfqHpApQOPZjDZx5Tl9RH4Rtvd31uHK` |
 
 - アーカイブ保持（削除禁止・旧 MiniMax `voice_id`）：
   - `reimu`: `voice_01a289346fdf70409d494eb88ef087dd_b393f49d8b2bb6ae_d7ecd9ba30af05f0a80fa06bb170c5e6`
   - `marisa`: `voice_01a28934b73979d0bf91c520c6c906b4_604053d4d450b9a9_d4b7226f6375339ae1a4794f224cf7f8`
-- 立ち絵・画像素材の格納：新チャンネルの各 `素材/characters/<char_id>/` へ配置予定（`art_spec`・`subtitle_style`・`expressions` 定義は移行済み）。
+- 立ち絵・画像素材：4 キャラ全員、`素材/characters/<char_id>/matsu_v1/` へ松プラン必須 15 枚配備確認済み（2026-12-29）。
 - 次期追加候補キャラ：`ran`（八雲藍）、`chen`（橙）（`config/characters/planned_roster.yaml`）。
 
 ---
@@ -63,7 +63,10 @@
 - **サムネイル**：`basic_split` / `sizzle_full` の 2 プリセット。既定キャラは **左 `marisa` ／ 右 `reimu`**、`default_tag: "進化×科学雑学"`、`default_subcopy: "科学と進化の歴史で解き明かす！"`。
 - **終了画面**：既定キャラは **左 `marisa` ／ 右 `reimu`**、`subscribe_tagline: "地球と生命の進化から日常の「なぜ？」を解き明かす！"`。
 - **OP シーケンス**：`opening_sequence.enabled: false`（必要時に別ブラッシュアップで設計・有効化）。
-- **本編／終了画面 BGM・SE**：未選定（新チャンネルの `素材/audio/bgm/`・`se/` へ格納・確定後に `config/project.yaml` へ追記。東方原曲・第三者著作物の AI 投入禁止）。
+- **音声・BGM・SE 方針**（`audio_policy.mode: free_primary`）：
+  - **キャラ音声**：確定済み Gemini 3.8 の 4 名（`voice_id` 変更不可）をそのまま継続利用。
+  - **BGM・SE**：主に商用利用可のフリー音源から新規調達予定（未選定）。候補確定後に `素材/audio/bgm/`（`1KZ5ILj209J0k2lBpuI7VoiY-Liqn-yVc`）・`se/`（`12r8ykUoBGDcMQfj16wLvNiW9vtvILtrD`）の Drive ID・クレジット表記・URL を `config/project.yaml` へ登録する。
+  - **厳守**：外部フリー音源・東方原曲・第三者著作物の AI API 投入は厳禁（クレジット必須表記の省略禁止）。
 
 ---
 

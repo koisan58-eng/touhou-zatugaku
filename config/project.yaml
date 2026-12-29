@@ -122,9 +122,13 @@ drive:
     assets_root_id: "1D5umd0wY723XlqyZYm8_MSIzNoj5mjRt"
     characters_id: "1se91EeX2_nyK994vhnUVpHEksIne2tp2"
     characters_reimu_id: "1Cdlr59zxNa4OK3tmeq4CA8xbab9cqJY4"
+    reimu_matsu_v1_id: "1tICQ_s8l6KvQtW-4xlJUfbCXFzx8jKmB"
     characters_marisa_id: "1aet8eotJ4AUdIayx4yebvErZ37mFiCBx"
+    marisa_matsu_v1_id: "16gyzbeNjryyxGi9wkgLcgb0_iCNtyndr"
     characters_yuyuko_id: "16EfqHpApQOPZjDZx5Tl9RH4Rtvd31uHK"
+    yuyuko_matsu_v1_id: "1csOhYqMJz8Jd9sHulA2_nvqcXaBFq2wM"
     characters_youmu_id: "1iZu07elNKuP3E94lI2aja3MdbIcxJaxY"
+    youmu_matsu_v1_id: "1LyafqJyjX5t6DmF0_Jk-7qXo5Am9WfEE"
     audio_id: "1Fowsr7Ea-7n8XozuVsC7BQl4JobwSGD5"
     bgm_id: "1KZ5ILj209J0k2lBpuI7VoiY-Liqn-yVc"
     se_id: "12r8ykUoBGDcMQfj16wLvNiW9vtvILtrD"
@@ -190,9 +194,10 @@ compliance:
     - 東方Project（上海アリス幻樂団）二次創作である旨と使用BGM・SE・画像素材の権利クリア状況を概要欄へ記載する
 
 audio_policy:
-  mode: hybrid_ai_and_free
+  mode: free_primary
+  procurement_policy: "キャラ音声は確定済み Gemini 3.8 の4名（voice_id変更不可）を継続利用。BGM・SEは主に商用利用可のフリー音源から新規調達し、確定後にDrive IDとクレジット表記を登録する。"
   default_credits:
-    - "本編BGM・SE：オリジナル音源（商用利用可・東方原曲不使用）"
+    - "本編BGM・SE：商用利用可フリー音源（選定確定後に権利表記・URLを登録／東方原曲不使用）"
   ending_credit_bgm:
     role: youtube_end_screen
     title: ""
