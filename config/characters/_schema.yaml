@@ -2,7 +2,7 @@
 # 新しいキャラクターを追加する際は、このファイルをコピーして
 # `config/characters/<char_id>.yaml` を作成する。
 
-id: "char_id"               # 小文字英数字ID（例: host_a, host_b）
+id: "char_id"               # 小文字英数字ID（例: reimu, marisa, yuyuko, youmu）
 name: "表示名"              # 画面・クレジット・概要欄のフルネーム
 short_name: "短縮名"        # 字幕ネームバッジに表示する短い名前
 default_side: "left"        # "left" | "right"

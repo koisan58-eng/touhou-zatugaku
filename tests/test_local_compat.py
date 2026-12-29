@@ -6,6 +6,7 @@ from pathlib import Path
 
 import yaml
 
+from src.config_loader import load_cast_configs, load_layout_config, load_project_config
 from src.renderer import find_japanese_font_path
 from src.youtube_kit import _load_thumbnail_font
 
@@ -60,3 +61,86 @@ def test_font_env_override_and_fallback(monkeypatch) -> None:
     monkeypatch.setenv("STUDIO_THUMB_FONT", regular_path)
     font_override = _load_thumbnail_font(32, {"font_candidates": ["/nonexistent/path/font.ttc"]})
     assert font_override is not None
+
+
+def test_migrated_channel_and_character_configs() -> None:
+    char_dir = REPO_ROOT / "config" / "characters"
+    assert not (char_dir / "host_a.yaml").exists()
+    assert not (char_dir / "host_b.yaml").exists()
+    for fname in ("reimu.yaml", "marisa.yaml", "yuyuko.yaml", "youmu.yaml", "planned_roster.yaml", "script_style_guide.md"):
+        assert (char_dir / fname).is_file(), f"Missing migrated character file: {fname}"
+
+    proj = load_project_config()
+    layout = load_layout_config()
+    cast = load_cast_configs(["marisa", "reimu", "yuyuko", "youmu"])
+
+    assert proj["project"]["id"] == "touhou-zatugaku"
+    assert proj["drive"]["project_root_id"] == "1PCyWNxPxMcRNBf_QlBWNhFYKQenNZTvE"
+
+    folders = proj["drive"]["folders"]
+    expected_voices = {
+        "reimu": "voice_czgk4e74js58",
+        "marisa": "voice_vx0s6abcorjt",
+        "yuyuko": "voice_adwcn6nfcn6p",
+        "youmu": "voice_99t8slxvb3ts",
+    }
+    for cid, vid in expected_voices.items():
+        cfg = cast[cid]
+        assert cfg["voice_gemini38"]["voice_id"] == vid
+        assert cfg["drive_folder_id"], f"{cid} drive_folder_id must be set"
+        assert cfg["drive_folder_id"] == folders[f"characters_{cid}_id"]
+        assert "matsu_v1_drive_folder_id" not in cfg
+        assert "base_drive_file_id" not in (cfg.get("art_spec") or {})
+        assert "ibaraki_role" not in (cfg.get("speech_style") or {})
+        assert (cfg.get("speech_style") or {}).get("role")
+
+    disclaimer = proj["compliance"]["disclaimer"]
+    assert "東方Project" in disclaimer and "上海アリス幻樂団" in disclaimer
+    assert "医師・薬剤師" in disclaimer
+    assert "医療アドバイス" in disclaimer
+    assert "上海アリス幻樂団" in proj["compliance"]["cast_credit_suffix"]
+
+    assert layout["thumbnail"]["characters"]["left_char_id"] == "marisa"
+    assert layout["thumbnail"]["characters"]["right_char_id"] == "reimu"
+    assert layout["ending_screen"]["left_char_id"] == "marisa"
+    assert layout["ending_screen"]["right_char_id"] == "reimu"
+    assert layout["opening_sequence"]["enabled"] is False
+
+    style_guide = (char_dir / "script_style_guide.md").read_text(encoding="utf-8")
+    assert "医師・薬剤師" in style_guide
+    assert "この世界は、地球と生き物たちが紡いだ歴史の結果でできている" in style_guide
+
+    forbidden = [
+        "ibaraki_role",
+        "茨城",
+        "おかめ納豆",
+        "タカノフーズ",
+        "<YOUR_GITHUB_OWNER>",
+        "My Commentary Studio",
+        "1ZgTqcnL6EKf199i2_-AiUpMgeocVkC8E",
+        "1VlbndzMb1bmt7ATB4bzlPbf8UMRn0csu",
+        "1RbfOMafm_e4_4V9kh1ZzY3Mo4Botzh6e",
+        "18MTMjr5denlQVsGVjjL5LjSUk5wKo0zR",
+        "1xS4y282fstMGL2dNHf5x-ngvozda0BF7",
+        "1azH97m0lsjH_q3jv019MivzXiXgpu4iM",
+        "1YT3Zj1a0I890C0KX6DZDPvUHIgy7FxEi",
+        "1-TDQMPW92qbRLagckA3B0PP7FRymQgmr",
+        "1h8t0Mal1E-W7q3Dfv3pM0xuACItIyv8P",
+        "1j7YzItB-OxjKbMq9TYJ_v6PrCpxTHiLE",
+        "1GW3TUwaXcSborwOFXDQFQC-y7pRz1VPN",
+        "1_YQ2kz_QVT5IF-UCB_TB5lJvGd2pyK1z",
+        "1XmLVIt589mdxYCrEatdOzyHRZI3HG6ar",
+        "1SEgI8lSuwlebR3ESldO2lnG0La_8L-AI",
+    ]
+    scan_paths = [
+        REPO_ROOT / "config" / "project.yaml",
+        REPO_ROOT / "config" / "layout.yaml",
+        REPO_ROOT / "docs" / "PRODUCTION_HANDOFF.md",
+        *char_dir.glob("*"),
+    ]
+    for path in scan_paths:
+        if not path.is_file():
+            continue
+        content = path.read_text(encoding="utf-8")
+        for token in forbidden:
+            assert token not in content, f"Forbidden legacy token {token!r} found in {path}"

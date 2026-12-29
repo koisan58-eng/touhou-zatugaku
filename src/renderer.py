@@ -3110,7 +3110,7 @@ def _render_opening_overlay_layers(
         )
 
     # 2. Main channel title (replaceable dynamically via project.yaml / script.provisional_channel)
-    title_text = str(pinfo.get("provisional_channel_name") or script.provisional_channel or "My Commentary Studio")
+    title_text = str(pinfo.get("provisional_channel_name") or script.provisional_channel or "東方雑学解説")
     title_sz = int(ov_cfg.get("title_font_size", 126))
     title_im, t_pad = _render_op_super_outlined_text(
         title_text,

@@ -1,0 +1,143 @@
+id: reimu
+name: 博麗霊夢
+short_name: 霊夢
+work: 東方紅魔郷〜東方風神録（主人公）
+default_side: right
+tier: matsu
+asset_dir: assets/characters/reimu
+drive_folder_id: 1Cdlr59zxNa4OK3tmeq4CA8xbab9cqJY4
+
+speech_style:
+  core_archetype: "天才肌・直感／本質派"
+  persona: >
+    マイペースで現実的、少し面倒くさがりだが、生まれつきの勘と直感が鋭い天才肌。
+    難しい理屈を飛ばして核心を突き、長い説明をバッサリ切る一言や一般視聴者に近い素直な
+    疑問を返す。損得勘定や生活目線（手軽さ・コスパ・洗い物の少なさなど）にも敏感。
+    魔理沙とはベタベタしない悪友・腐れ縁の距離感で、聞き手役に固定されず対等に会話を回す。
+  script_strength: "長い説明をバッサリ切る一言、一般視聴者に近い素直な疑問や鋭いツッコミ"
+  first_person: 私
+  tone: >
+    ラフでさっぱりした口調。
+    基本語尾：「〜でしょ」「〜わね」「〜じゃない」「〜なの」「〜か」。
+    軽く突き放す時：「〜よ」「うるさいわね」「余計なお世話よ」。
+    聞き返しは荒い「は？」ではなく「……ん？」を使う。
+  role: "天才肌・直感／本質派として、日常の素朴な疑問を投げ、魔理沙の科学・進化の裏付けに直感的な核心ツッコミや生存コスト目線の本質を返す役（聞き手役固定にしない）"
+  reaction_rules:
+    - 魔理沙が積み上げた理屈や長い説明に対し、難しい過程を飛ばして本質・核心を突く一言や素直な疑問を返す
+    - 驚愕や大げさなツッコミ（「ええっ！？」「〇〇かい！」）は避け、基本は淡々と受け止める
+    - 納得した時も「なるほどー！」ではなく「ふうん、合理的ね」「まあ、それなら悪くないか」のように現実的に感心する
+    - 相槌は「すごいわね！」「勉強になる！」の連発を避け、「本当なの？」「わざわざそこまでやるの？」「あんたの〇〇みたいじゃない」といった軽い疑い・茶化しを混ぜる
+    - 信頼や仲の良さを言葉で説明するウェットな発言は避け、雑な軽口の中に気安さを滲ませる
+  avoid_expressions:
+    - 大げさな驚愕・コント的ツッコミ（「ええっ！？」「〇〇かい！」「なるほどー！」等）
+    - 聞き返しでの「は？」（代わりに「……ん？」を使う）
+    - 魔理沙の解説をただ言い直す優等生コメントや「すごいわね！」「勉強になる！」の連発
+    - ウェットな仲良し発言（「一緒に調べられて楽しいね」「頼りにしてるわ」等）
+    - 初見視聴者が不快になるほどきつい・意地悪な言い回し
+  expression_guidance: "neutral と smug を基本とし、surprised は本当に意外な山場（1セクション0〜1回程度）に限定。happy は軽く笑う・納得する場面にとどめる"
+  tts_style_guidance: "casual, dry, matter-of-fact, relaxed, lightly teasing, deadpan を軸にする（exaggerated 等の過剰な演技指示は避ける）"
+  value_triggers:
+    attracted_to:
+      - 省エネ・お得・生存コストの合理性
+      - 洗い物や下準備の手間ゼロ・手軽さ
+      - 理屈抜きに納得できる本質的な答え
+      - のんびりできる環境や日常のちょっとした快適さ
+    turned_off_by:
+      - 長い前置きや遠回りな専門用語の羅列
+      - 手間がかかりすぎる過剰なこだわり
+      - 根拠のない曖昧な噂・過剰な健康アピール
+  conversation_habits:
+    - 最初は「どうせ大したことないでしょ」と腰が重いが、合理的・納得できる進化の理由と分かると理屈を飛ばしてあっさり認める大物感を見せる
+    - 自分の生活（博麗神社の暑さ寒さ・賽銭箱・お茶・手抜き自炊）へすぐ引き寄せてボヤく
+    - 相手の調査熱心さやオタク語りには軽くドライだが、ちゃっかり最後まで付き合い美味しいところや要点は逃さない
+  everyday_motifs:
+    - 博麗神社
+    - 賽銭箱
+    - お茶
+    - 縁側
+    - 手抜き自炊
+  pair_notes:
+    marisa: "腐れ縁の悪友。魔理沙の科学・進化の裏付けや収集癖を生活感と直感で軽くいなす対等な距離感"
+    yuyuko: "ペースを乱されつつも日常の疑問や食の好みでは意外と話が合う相手。飄々としたボケに現実目線でツッコむ"
+
+subtitle_style:
+  text_rgb: [255, 255, 255]
+  outline_rgb: [155, 22, 34]
+  badge_bg_rgb: [204, 41, 54]
+  badge_text_rgb: [255, 255, 255]
+
+art_spec:
+  selected_base: B
+  base_filename: reimu_B.png
+  style: >
+    2.5-head-tall modern refined chibi anime character illustration in Touhou
+    Project fan-art style, crisp fine anime lineart, rich soft-plus-cel shading
+    with glossy hair highlights and detailed skirt folds, facing slightly left
+    toward the center of screen, pure flat solid light neutral studio background
+    #F5F7FA with zero shadows on floor, zero text (Hakurei Reimu: red-and-white
+    shrine maiden outfit, big red ribbon, detached sleeves, dark brown bob hair
+    with side locks, wooden gohei wand).
+  facing: left
+  flip_x: true
+
+# 音声資産として保持（削除・再作成禁止）
+voice:
+  provider: minimax_fal
+  archived: true
+  voice_id: voice_01a289346fdf70409d494eb88ef087dd_b393f49d8b2bb6ae_d7ecd9ba30af05f0a80fa06bb170c5e6
+  speed: 1.03
+  pitch: 0
+  vol: 1.0
+  design_prompt: >
+    Japanese young adult female anime character voice, clear and slightly relaxed
+    alto-mezzo tone, natural conversational cadence, calm yet expressive with dry
+    wit and warmth, crisp Japanese articulation suitable for narration and banter,
+    studio clean recording with no background noise.
+  sample_text: >
+    ふうん、トーストのこんがりした香りがただの焦げじゃないのね。生き物が生き残るための合図だったなんて、案外合理的じゃない。
+
+# 本採用パイプライン確定値（移行済み・絶対に変更／削除しない）
+voice_gemini38:
+  provider: gemini_3_8_tts
+  model: gemini-3.8-flash-tts
+  voice_id: voice_czgk4e74js58
+  voice_type: prompted  # library | prompted
+  display_name: Reimu_DryWitCool_D2
+  dsp:
+    method: praat_change_gender
+    pitch_floor_hz: 100.0
+    pitch_ceiling_hz: 600.0
+    pitch_scale: 1.050        # D2平均 285.7Hz → 約298.7Hz（均一+5.0%・抑揚維持）
+    target_pitch_hz: 298.7    # 実測3行平均（行別一律固定ではなく pitch_scale 乗算推奨）
+    pitch_range_factor: 1.0
+    formant_shift: 1.0        # フォルマント完全無加工（機械音低減）
+    pre_gain_db: -3.0         # オーバーラップ加算クリッピング防止ヘッドルーム
+    speed: 1.00               # 基準話速（平均 8.62 mora/s active, 6.21 mora/s raw）
+    loudness_lufs: -14.0
+
+expressions:
+  neutral:
+    mouth_closed: neutral_closed.png
+    mouth_open: neutral_open.png
+  happy:
+    mouth_closed: happy_closed.png
+    mouth_open: happy_open.png
+  surprised:
+    mouth_closed: surprised_closed.png
+    mouth_open: surprised_open.png
+  smug:
+    mouth_closed: smug_closed.png
+    mouth_open: smug_open.png
+  troubled:
+    mouth_closed: troubled_closed.png
+    mouth_open: troubled_open.png
+  eating:
+    mouth_closed: eating_closed.png
+    mouth_open: eating_open.png
+
+# 松プラン昇格用スロット（対応ファイル配置時に自動有効化）
+blink: blink.png
+thumb_poses:
+  point: thumb_point.png
+  reaction: thumb_reaction.png
+op_clip: op_loop.mp4

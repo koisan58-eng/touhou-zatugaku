@@ -1,9 +1,83 @@
-# 追加予定キャスト・コンビ一覧（必要に応じて追記）
-# 新キャラを実装したら config/characters/<char_id>.yaml を作成し、status を active へ更新する。
+# 今後追加予定の東方キャラクター候補（ユーザー希望：紅魔郷〜風神録）
+# 稼働中の4名（霊夢・魔理沙・幽々子・妖夢）は config/characters/<id>.yaml に定義済み。
+# 新キャラを投入する際は _schema.yaml（value_triggers / conversation_habits / everyday_motifs / pair_notes を含む）に準拠し、
+# 必要に応じて config/characters/script_style_guide.md §7 にペア別モジュールを追加する。
 
-pairs:
-  - pair_id: main_duo
-    members: [host_a, host_b]
-    status: template_ready
-    recommended_topics: "メイン解説・比較検証・雑学全般"
-    notes: "新チャンネル立ち上げ時に自分のキャラID・設定へリネーム／差し替えしてください。"
+planned_characters:
+  reimu:
+    name: 博麗霊夢
+    work: 東方紅魔郷〜東方風神録（主人公）
+    status: active
+    config_path: config/characters/reimu.yaml
+    recommended_side: right
+    specialty: 日常の素朴な疑問・生存コストの合理性・直感による本質ツッコミ
+    voice_concept: ラフでさっぱりしたクール＆ドライな女声（voice_czgk4e74js58）
+    speech_hint: 長い理屈を飛ばして核心を突き、生活目線で共感・ツッコミを入れる
+
+  marisa:
+    name: 霧雨魔理沙
+    work: 東方紅魔郷〜東方風神録（主人公）
+    status: active
+    config_path: config/characters/marisa.yaml
+    recommended_side: left
+    specialty: 科学メカニズム・進化生物学の調査・自然選択やトレードオフのデータ比較
+    voice_concept: ぶっきらぼうで中性的なテンポの良い女声（voice_vx0s6abcorjt）
+    speech_hint: 下調べした科学・進化の裏付けを雑談感覚で持ち込む（一人称「私」固定）
+
+  yuyuko:
+    name: 西行寺幽々子
+    work: 東方妖々夢（6面ボス）
+    status: active
+    config_path: config/characters/yuyuko.yaml
+    recommended_side: right
+    specialty: 食文化・香りや感覚の疑問・進化のバランスと引き算の美学を突く洞察
+    voice_concept: おっとり優雅で大人の余裕と鋭さを持つ女声（voice_adwcn6nfcn6p）
+    speech_hint: 柔らかい女性言葉で脱線しつつ、要所で進化や仕組みの本質を一言で言語化
+
+  youmu:
+    name: 魂魄妖夢
+    work: 東方妖々夢（5面ボス）
+    status: active
+    config_path: config/characters/youmu.yaml
+    recommended_side: left
+    specialty: 人体・薬理・化学反応の丁寧な整理・科学的根拠の補足・医療免責の明示
+    voice_concept: 凛として誠実、生真面目で澄んだ女声（voice_99t8slxvb3ts）
+    speech_hint: 常に敬語ベースで事実を正確に説明し、幽々子の比喩を真面目に訂正して補足へ繋ぐ
+
+  ran:
+    name: 八雲藍
+    work: 東方妖々夢（EXボス）
+    status: planned
+    recommended_side: left
+    specialty: 進化のトレードオフ定量比較・エネルギー収支・確率と自然選択の理論解説
+    voice_concept: 知的で包容力のある落ち着いたお姉さん声（橙への優しいツッコミ）
+    speech_hint: 計算・データに強く落ち着いているが、橙の反応を微笑ましく見守る
+
+  chen:
+    name: 橙
+    work: 東方妖々夢（2面ボス）
+    status: planned
+    recommended_side: right
+    specialty: 動物と人間の比較・感覚や毛皮/体温の素朴な疑問・素直なリアクション役
+    voice_concept: 元気で無邪気な少女声（藍との掛け合いで「藍さま！」が映える）
+    speech_hint: 素直で好奇心旺盛、日常や生き物の不思議な点へ真っ直ぐ疑問を投げる（過度な幼児化は避ける）
+
+suggested_pairings:
+  - episode_idea: "なぜ、こんがり焼いたものは美味しいの？（メイラード反応×栄養・安全のシグナル）"
+    cast: [marisa, reimu]
+    reason: 化学反応と進化シグナルを調べる魔理沙×「美味しいから食べるでしょ」と本質を突く霊夢の王道コンビ
+  - episode_idea: "どうして人間はビタミンを食事から取らないといけないの？（合成能力の喪失×生存コストの節約）"
+    cast: [yuyuko, youmu]
+    reason: 果実や食の雑談から入る幽々子×代謝とコスト節約の根拠を丁寧に整理する妖夢の落ち着いた掛け合い
+  - episode_idea: "人間はなぜ髪があるの？（体温調節・保護×進化のトレードオフ）"
+    cast: [marisa, reimu]
+    reason: 体温調節や紫外線防御の仮説を並べる魔理沙×日常の手間や生活目線で切り返す霊夢が噛み合う
+  - episode_idea: "糖と脂肪を取ると、なぜ太るの？（飢餓への適応×現代環境とのミスマッチ）"
+    cast: [reimu, yuyuko]
+    reason: 現代の食事や現実目線を語る霊夢×「昔はごちそうだったのね」と本質を掬う幽々子のギャップ
+  - episode_idea: "痛み止めを飲むと、なぜ胃が痛くなるの？（生体防御システムと薬理作用の仕組み）"
+    cast: [youmu, yuyuko]
+    reason: 薬理メカニズムと医療相談の注意点を誠実に押さえられる妖夢と、穏やかに受け止める幽々子の安心感
+  - episode_idea: "哺乳類の毛皮と体温維持のエネルギー計算（将来拡張）"
+    cast: [ran, chen]
+    reason: エネルギー収支を計算する藍×動物目線で疑問を投げる橙の相性が抜群

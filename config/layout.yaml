@@ -22,6 +22,7 @@ map_card:
 
 characters:
   left_slot:
+    # Marisa defaults to left side
     anchor_x: 182
     bottom_y: 1102
     target_height: 580
@@ -29,6 +30,7 @@ characters:
     speaker_bounce_hz: 0.75
     inactive_brightness: 0.78
   right_slot:
+    # Reimu defaults to right side
     anchor_x: 1738
     bottom_y: 1102
     target_height: 580
@@ -93,10 +95,10 @@ ending_screen:
   show_top_cta_pill: false
   cta_text: "チャンネル登録・高評価・コメントよろしくお願いします！"
   video_slots: 1
-  subscribe_tagline: "次回も楽しくわかりやすく解説をお届け！"
+  subscribe_tagline: "地球と生命の進化から日常の「なぜ？」を解き明かす！"
   cta_bubble_enabled: true
   cta_bubble_lines:
-    - "「面白かった！役に立った！」と思ったら"
+    - "「なるほど！面白かった！」と思ったら"
     - "高評価＆チャンネル登録で応援してね！"
   action_badges_enabled: true
   action_badge_arrow_size: 28.0
@@ -128,6 +130,8 @@ ending_screen:
   credit_box_max_width: 1090
   credit_box_padding_x: 22
   credit_box_padding_y: 14
+  left_char_id: "marisa"
+  right_char_id: "reimu"
   character_height: 385
   left_anchor_x: 195
   right_anchor_x: 1725
@@ -145,14 +149,14 @@ thumbnail:
     duration_badge_box: [1088, 634, 1268, 708]
     text_max_x: 785
     text_max_y: 590
-  default_tag: "徹底解説"
-  default_subcopy: "わかりやすく本音で解説！"
+  default_tag: "進化×科学雑学"
+  default_subcopy: "科学と進化の歴史で解き明かす！"
   auto_boost_digits: true
   emphasis_scale: 1.22
   characters:
     default_mode: "dual" # dual | single_left | single_right | none
-    left_char_id: "host_a"
-    right_char_id: "host_b"
+    left_char_id: "marisa"
+    right_char_id: "reimu"
     left_expression: "smug"
     left_mouth: "open"
     right_expression: "surprised"

@@ -94,7 +94,7 @@ class EpisodeScript(BaseModel):
     episode_id: str
     title: str
     subtitle: str = ""
-    provisional_channel: str = "My Commentary Studio"
+    provisional_channel: str = "東方雑学解説"
     cast: list[str]
     sections: list[SectionSpec] = Field(default_factory=list)
     shots: list[ShotSpec] = Field(default_factory=list)

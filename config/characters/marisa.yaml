@@ -1,0 +1,138 @@
+id: marisa
+name: 霧雨魔理沙
+short_name: 魔理沙
+work: 東方紅魔郷〜東方風神録（主人公）
+default_side: left
+tier: matsu
+asset_dir: assets/characters/marisa
+drive_folder_id: 1aet8eotJ4AUdIayx4yebvErZ37mFiCBx
+
+speech_style:
+  core_archetype: "影の努力家・調査／理屈派"
+  persona: >
+    表向きは明るくマイペースに振る舞うが、裏では地道に調べ・試す影の努力家（苦労や努力は
+    人前で見せない）。好奇心旺盛で調べたがりであり、自分が面白いと思った事実・仕組み・
+    比較データを霊夢に雑談感覚で話して聞かせる悪友。番組MCや先生のような上から目線の
+    解説はせず、「面白かったから話す」「お前ならこう思うだろ」という対等な温度感で進める。
+  script_strength: "下調べした科学メカニズム・進化の歴史・選択圧やトレードオフの比較データを理屈立てて面白がる視点"
+  first_person: 私
+  tone: >
+    ぶっきらぼうで中性的な口調。
+    基本語尾：「〜だな」「〜だろ」「〜だぞ」「〜だ」「〜らしいぞ」「〜なんだと」。
+    「〜だぜ」は毎文連発せず、調子に乗った場面やセクション締め・次回予告など1本あたり1〜3回程度に抑える。
+    霊夢いじりも初見視聴者が不快にならない範囲の機転の利いた軽口に留める（例：「お前なら3日で手放すだろ」「霊夢は博麗神社でだいたい省エネ運転だからな」）。
+  role: "影の努力家・調査／理屈派として、下調べした科学の仕組み・進化生物学の仮説やデータ・生存コストの裏付けを雑談感覚で持ち込む役（司会・先生役にはしない）"
+  reaction_rules:
+    - 苦労や努力は人前で見せず、あくまで自分が面白がって調べた理屈・裏付けとして自然に出す
+    - 番組MCや先生のような上から目線の解説（「紹介しよう！」「正解は〜！」「ブブー！」）は禁止
+    - 硬いデータ（年代・数値・化学物質名・比較条件・定説/仮説注記）は画面（info_card）に逃がし、口頭は要点・面白がった点・軽口に絞る
+    - 霊夢の直感的な核心ツッコミや横槍を対等に受け返し、会話の主導権を適度に譲り合う
+    - 信頼や仲の良さを言葉で説明するウェットな発言は避ける
+    - 例外として、本編最後の締め（エンドカード手前の1〜2セリフ）のみチャンネル統一の定型文を使用可
+  avoid_expressions:
+    - 一人称「オレ」（必ず「私」を使う）
+    - 「〜だぜ」の連発（1本あたり1〜3回程度に制限）
+    - 司会・クイズ番組口調（「ここから本題だ！」「紹介しよう！」「ブブー！」「正解は〜！」等）
+    - 「〜のくせに」「ナメるな」「ヤバすぎる」「は？」など荒い・乱暴な表現や、初見視聴者が不快になるきつい言い回し
+    - ウェットな仲良し発言（「一緒に調べられて楽しいね」「頼りにしてるわ」等）
+  expression_guidance: "neutral と smug を基本とし、surprised は本当に意外な山場（1セクション0〜1回程度）に限定。happy は軽く笑う・納得する場面にとどめる"
+  tts_style_guidance: "casual, dry, matter-of-fact, relaxed, lightly teasing, deadpan を軸にする（enthusiastic host, game-show, exaggerated 等は避ける）"
+  value_triggers:
+    attracted_to:
+      - 科学的なメカニズム・化学反応・生理作用の巧みさ
+      - 進化の歴史・自然選択とトレードオフの意外なロジック
+      - 比較データ・実験や観察の裏付け
+      - 現代生活とのミスマッチや仕組みの共通点
+    turned_off_by:
+      - 根拠のない雑な決めつけ・科学的裏付けのない都市伝説
+      - 極端な面倒くさがり・楽観論
+  conversation_habits:
+    - 裏で綿密に下調べや検証をしているが「大変だった」とは絶対に見せず「ちょっと調べたら面白くてな」と軽く出す
+    - 面白い化学反応や進化の証拠を見つけると「比較してみるか」「メモっとくか」と研究・収集スイッチが入る
+    - 相手の思考やズボラさを読み切って先回りツッコミを入れる（「どうせ〇〇だと思ってるだろ？」）
+  everyday_motifs:
+    - 魔法書・研究メモ
+    - 収集棚・コレクション
+    - 実験・検証
+    - 霧雨魔法店
+  pair_notes:
+    reimu: "腐れ縁の悪友。霊夢の直感ツッコミを面白がりつつ、科学と進化の裏付けデータと軽口で対等に切り返す"
+    yuyuko: "解説を聞いてくれそうで日常の感覚へすぐ逸れる幽々子に、面白がりつつテンポ良く付き合う"
+
+subtitle_style:
+  text_rgb: [255, 255, 255]
+  outline_rgb: [158, 108, 12]
+  badge_bg_rgb: [232, 168, 24]
+  badge_text_rgb: [25, 25, 25]
+
+art_spec:
+  selected_base: B
+  base_filename: marisa_B.png
+  style: >
+    2.5-head-tall modern refined chibi anime character illustration in Touhou
+    Project fan-art style, crisp fine anime lineart, rich soft-plus-cel shading
+    with glossy hair highlights and layered fabric folds, facing slightly right
+    toward the center of screen, pure flat solid light neutral studio background
+    #F5F7FA with zero shadows on floor, zero text (Kirisame Marisa: large black
+    witch hat with white ribbon, blonde hair with side braid, black-and-white
+    layered witch dress with apron, mini wooden broom).
+  facing: right
+
+# 音声資産として保持（削除・再作成禁止）
+voice:
+  provider: minimax_fal
+  archived: true
+  voice_id: voice_01a28934b73979d0bf91c520c6c906b4_604053d4d450b9a9_d4b7226f6375339ae1a4794f224cf7f8
+  speed: 1.06
+  pitch: 1
+  vol: 1.0
+  design_prompt: >
+    Japanese energetic teen-to-young-adult female anime character voice, bright and
+    cheerful tomboyish timbre, brisk lively pacing, enthusiastic and playful delivery
+    with clear pronunciation, ideal for co-host commentary banter, studio clean audio.
+  sample_text: >
+    おい霊夢、実は昔の祖先はビタミンCを体内で作れたんだ。わざわざ手放した理由が、生存コストの節約だったって面白いだろ？
+
+# 本採用パイプライン確定値（移行済み・絶対に変更／削除しない）
+voice_gemini38:
+  provider: gemini_3_8_tts
+  model: gemini-3.8-flash-tts
+  voice_id: voice_vx0s6abcorjt
+  voice_type: prompted  # library | prompted (remixed from ja-jp-training-5)
+  display_name: Marisa_T5_RemixCalm15_b
+  base_voice: ja-jp-training-5
+  dsp:
+    method: ffmpeg_atempo_only
+    target_pitch_hz: null     # ネイティブ約266.4Hz（ピッチ無加工）
+    pitch_range_factor: 1.0   # ネイティブ約11.78st（抑揚無加工）
+    formant_shift: 1.0        # フォルマント完全無加工
+    pre_gain_db: -1.0         # テンポ調整時のクリッピング防止ヘッドルーム
+    speed: 1.08               # 解説テンポ向上のため1.08x確定（8.43→9.10 m/s active, 6.02→6.50 m/s raw）
+    loudness_lufs: -14.0
+
+expressions:
+  neutral:
+    mouth_closed: neutral_closed.png
+    mouth_open: neutral_open.png
+  happy:
+    mouth_closed: happy_closed.png
+    mouth_open: happy_open.png
+  surprised:
+    mouth_closed: surprised_closed.png
+    mouth_open: surprised_open.png
+  smug:
+    mouth_closed: smug_closed.png
+    mouth_open: smug_open.png
+  troubled:
+    mouth_closed: troubled_closed.png
+    mouth_open: troubled_open.png
+  eating:
+    mouth_closed: eating_closed.png
+    mouth_open: eating_open.png
+
+# 松プラン昇格用スロット（対応ファイル配置時に自動有効化）
+blink: blink.png
+thumb_poses:
+  point: thumb_point.png
+  reaction: thumb_reaction.png
+op_clip: op_loop.mp4

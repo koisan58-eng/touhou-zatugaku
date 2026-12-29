@@ -1197,9 +1197,9 @@ def generate_thumbnail_template(
     left_slot: ThumbnailCharacterSlot = spec.left_character or ThumbnailCharacterSlot()
     right_slot: ThumbnailCharacterSlot = spec.right_character or ThumbnailCharacterSlot()
 
-    left_cid = left_slot.char_id or str(char_cfg_global.get("left_char_id", script.cast[0] if script.cast else "host_a"))
+    left_cid = left_slot.char_id or str(char_cfg_global.get("left_char_id", script.cast[0] if script.cast else "marisa"))
     right_cid = right_slot.char_id or str(
-        char_cfg_global.get("right_char_id", script.cast[1] if len(script.cast) > 1 else "host_b")
+        char_cfg_global.get("right_char_id", script.cast[1] if len(script.cast) > 1 else "reimu")
     )
     active_cids: list[str] = []
     if has_left:
@@ -1292,7 +1292,7 @@ def build_mobile_preview_sheet(
 ) -> Path:
     """Render a YouTube mobile-feed simulation sheet (320x180 cards + bottom-right duration badges)."""
     proj = load_project_config()
-    channel_name = str((proj.get("project") or {}).get("provisional_channel_name") or "My Commentary Studio")
+    channel_name = str((proj.get("project") or {}).get("provisional_channel_name") or "東方雑学解説")
     thumb_w, thumb_h = 320, 180
     card_pad_x, card_pad_y = 20, 18
     cols = 2 if len(items) > 1 else 1

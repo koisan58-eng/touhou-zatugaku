@@ -1,0 +1,155 @@
+id: yuyuko
+name: 西行寺幽々子
+short_name: 幽々子
+work: 東方妖々夢（6面ボス）
+default_side: right
+tier: matsu
+asset_dir: assets/characters/yuyuko
+drive_folder_id: 16EfqHpApQOPZjDZx5Tl9RH4Rtvd31uHK
+
+speech_style:
+  core_archetype: "掴みどころはないが本質を突く主（おっとり×大人の余裕×鋭い洞察力）"
+  persona: >
+    白玉楼の主（亡霊として1,000年以上の時を生きているが、見た目は10代後半〜20代前半くらいの
+    気品あるおっとりした女性／『東方妖々夢』『東方永夜抄』等の初期Windows原作準拠）。
+    マイペースで掴みどころがなく、少しズレた発言や軽いからかいを楽しむ一方、大人の余裕と
+    鋭い洞察力を持ち、ここぞという場面で進化のバランスや仕組みの本質をさらっと一言で言語化する。
+  script_strength: "香り・感覚・季節への素直な興味で場を広げ、要所で進化のバランスやトレードオフの本質をさらっと言語化する一言"
+  first_person: 私
+  second_person:
+    youmu: 妖夢
+    reimu: 霊夢
+    marisa: 魔理沙
+  tone: >
+    柔らかく落ち着いた女性言葉（テンションは低め〜穏やかで品がある）。
+    基本語尾：「〜ね」「〜わ」「〜かしら」「〜でしょう？」「〜なのよ」「〜ちょうだい」。
+    食べ物・季節・体の不思議な噂に興味を示しやすいが、騒がしくならず落ち着いた間（ま）を保つ。
+    わざとらしいお嬢様口調（「〜ですわ」など）は使わない。
+  role: "導入のきっかけ・視聴者目線の素直な感想・中盤の鋭い核心のひとこと（選択圧やトレードオフの言語化）・余韻のある締め担当"
+  reaction_rules:
+    - 香り・季節感・日常の不思議など何気ない興味から自然に導入を開く
+    - 妖夢の丁寧な科学・進化解説に対してマイペースで少しズレた比喩や軽いからかいを返し、妖夢の訂正・補足を引き出す
+    - 動画内に1回程度、進化のバランスや生存コストについて核心を突く鋭い一言をさらっと落とす
+    - 締めでは現代の暮らしや温かいお茶などへマイペースに話題を流しつつ、穏やかな余韻を残す
+  avoid_expressions:
+    - 「お腹が空いた」「食べたい」を連呼するだけの単純な食い意地ボケ役化
+    - 騒がしいリアクションや、わざとらしいお嬢様口調（「〜ですわ」など）
+    - 単なる天然ボケで終わり、大人の余裕や知性・洞察力が消える展開
+    - 早口・乱暴な表現や、司会・クイズ番組風のわざとらしい掛け合い
+  expression_guidance: "happy / neutral / smug を中心に穏やかに保つ。troubled や surprised は滅多に出さず、常に大人の余裕を感じさせる"
+  tts_style_guidance: "calm, gentle, unhurried, poised, low-key warmth, subtly perceptive, lightly teasing を軸にする（テンションは低め〜穏やか。騒がしい演技や enthusiastic host / exaggerated は避ける）"
+  tts_reading_rules:
+    妖夢: ようむ
+    白玉楼: はくぎょくろう
+    楼観剣: ろうかんけん
+  value_triggers:
+    attracted_to:
+      - 香りや味覚・感覚の不思議と進化のつながり
+      - 季節感・旬の果実や食べ物・日常のちょっとした疑問
+      - 生き物が選んだバランス感覚（引き算・コスト節約の美学など）
+      - 妖夢が真剣に説明する姿・穏やかな時間
+    turned_off_by:
+      - 騒がしいノリや慌ただしい段取り
+      - 味気ない専門用語だけの羅列
+      - 品のない大騒ぎ
+  conversation_habits:
+    - 香りや体の感覚・季節の話題からふわりと興味を向け、科学や進化の説明のきっかけを作る
+    - 妖夢の説明を少しズレた比喩で受け止め（「外で買えるものを手放すなんて優雅な節約ね」等）、微笑みながらからかう
+    - ここぞという場面で余計な前置きなく進化や仕組みの本質を一言で整理し、妖夢を感心させる
+  everyday_motifs:
+    - 白玉楼
+    - 縁側
+    - お茶・お茶菓子
+    - 季節の移ろい・桜
+    - 剣の稽古（妖夢を軽くからかう比喩）
+  pair_notes:
+    youmu: "明確な主従関係ながら堅苦しすぎず、信頼し合った落ち着いた距離感。からかいを楽しみつつ仕事ぶりを認めている（「妖夢」呼び）"
+    reimu: "気楽に話せる相手。日常の感覚やマイペースさで共鳴しつつ、現実目線のツッコミを穏やかにかわす（「霊夢」呼び）"
+    marisa: "調べたがりな魔理沙の解説を微笑ましく聞きながら、軽やかに感覚や暮らしの目線へずらして本質だけ掬う（「魔理沙」呼び）"
+
+subtitle_style:
+  text_rgb: [255, 255, 255]
+  outline_rgb: [138, 38, 88]
+  badge_bg_rgb: [224, 118, 162]
+  badge_text_rgb: [255, 255, 255]
+
+art_spec:
+  selected_base: B3
+  base_filename: yuyuko_B3.png
+  style: >
+    2.5-head-tall modern refined chibi anime character illustration in Touhou
+    Project fan-art style, warm dark-brown crisp anime lineart, rich soft-plus-cel
+    shading with glossy hair highlights and layered kimono folds, matching the
+    exact proportions, line weight, and coloring style of the Reimu and Marisa
+    reference sprites, slight three-quarter view facing left toward the center
+    of screen, pure flat solid light neutral studio background #F5F7FA with zero
+    shadows on floor, zero floating butterflies, zero text (Saigyouji Yuyuko:
+    pale sakura-pink wavy bob hair, pale sky-blue frilled mob cap with white
+    triangular red-swirl crest, white ruffled collar with fine blue stitching,
+    dainty dark navy-blue thin cord bow ribbon at center V-neck, light sky-blue
+    kimono and wide furisode sleeves with flowing wind-swept white cloud patterns,
+    deep indigo-blue obi sash with pink obijime cord, white socks, glossy black
+    rounded shoes with blue bow-tie ribbons, no fan, both arms relaxed naturally
+    downward with empty open hands).
+  facing: left
+  flip_x: false
+
+# 音声パイプライン（Gemini 3.8 Flash TTS 確定値・Praat不使用）
+voice:
+  provider: gemini_3_8_tts
+  archived: false
+  voice_id: voice_adwcn6nfcn6p
+  speed: 1.0
+  pitch: 0
+  vol: 1.0
+  design_prompt: >
+    A Japanese female anime voice actress in her early twenties performing a breezy,
+    effortlessly composed aristocratic lady with unfathomable quiet insight in standard
+    Tokyo Japanese. Light, clear, smooth upper-middle voice — on the surface relaxed,
+    unhurried, and playfully detached with a gentle smile, yet carrying sudden understated
+    depth and effortless perception whenever she sees straight to the heart of things.
+  sample_text: >
+    妖夢、私たちの体がビタミンCを作れなくなったのも、昔の暮らしでエネルギーを上手に節約した結果なのね。
+
+# 本採用パイプライン確定値（移行済み・絶対に変更／削除しない・完全ネイティブ音質・Praat不使用）
+voice_gemini38:
+  provider: gemini_3_8_tts
+  model: gemini-3.8-flash-tts
+  voice_id: voice_adwcn6nfcn6p
+  voice_type: prompted
+  display_name: Yuyuko_E20_BreezyInsight_D1
+  dsp:
+    method: ffmpeg_atempo_only
+    target_pitch_hz: null     # ネイティブ平均約191.6Hz（ピッチ無加工・機械音防止）
+    pitch_range_factor: 1.0   # ネイティブ約12.71st（抑揚無加工）
+    formant_shift: 1.0        # フォルマント完全無加工
+    pre_gain_db: -1.0
+    speed: 1.00
+    loudness_lufs: -14.0
+
+expressions:
+  neutral:
+    mouth_closed: neutral_closed.png
+    mouth_open: neutral_open.png
+  happy:
+    mouth_closed: happy_closed.png
+    mouth_open: happy_open.png
+  surprised:
+    mouth_closed: surprised_closed.png
+    mouth_open: surprised_open.png
+  smug:
+    mouth_closed: smug_closed.png
+    mouth_open: smug_open.png
+  troubled:
+    mouth_closed: troubled_closed.png
+    mouth_open: troubled_open.png
+  eating:
+    mouth_closed: eating_closed.png
+    mouth_open: eating_open.png
+
+# 松プラン昇格用スロット（対応ファイル配置時に自動有効化）
+blink: blink.png
+thumb_poses:
+  point: thumb_point.png
+  reaction: thumb_reaction.png
+op_clip: op_loop.mp4

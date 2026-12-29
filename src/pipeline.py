@@ -24,7 +24,7 @@ def _load_media_index(path: str | Path) -> MediaIndex:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(prog="commentary-video-studio")
+    parser = argparse.ArgumentParser(prog="touhou-zatugaku")
     sub = parser.add_subparsers(dest="command", required=True)
 
     p_shot = sub.add_parser("export-shotlist", help="Export mobile-friendly 02_ロケハン撮影リスト.md from script.json")
@@ -131,7 +131,7 @@ def main(argv: list[str] | None = None) -> int:
     p_th.add_argument("--show-watermark", action="store_true")
 
     p_val = sub.add_parser("validate", help="Validate project, layout, and character configs offline")
-    p_val.add_argument("--cast", nargs="+", default=["host_a", "host_b"])
+    p_val.add_argument("--cast", nargs="+", default=["marisa", "reimu", "yuyuko", "youmu"])
 
     args = parser.parse_args(argv)
 

@@ -68,56 +68,56 @@ def _write_dummy_chibi_set(root: Path, char_id: str, color: tuple[int, int, int]
 
 def _sample_script() -> dict:
     return {
-        "episode_id": "01_sample_topic",
-        "title": "クラフトコーヒーの焙煎",
-        "subtitle": "浅煎りと深煎りの違いと美味しい淹れ方",
-        "provisional_channel": "My Commentary Studio",
-        "cast": ["host_a", "host_b"],
+        "episode_id": "01_maillard_reaction",
+        "title": "こんがり焼いたものはなぜ美味しいの？",
+        "subtitle": "メイラード反応の仕組み＆進化上の理由",
+        "provisional_channel": "東方雑学解説",
+        "cast": ["marisa", "reimu"],
         "sections": [
-            {"section_id": "intro", "title": "オープニング・焙煎の奥深さ"},
-            {"section_id": "tasting", "title": "定番3種の飲み比べ"},
-            {"section_id": "roastery", "title": "ロースタリー見学のポイント"},
+            {"section_id": "intro", "title": "身近な疑問・焼き目の香り"},
+            {"section_id": "science", "title": "メイラード反応の仕組み"},
+            {"section_id": "evolution", "title": "進化上の理由と現代"},
         ],
         "shots": [
             {
                 "shot_id": "SHOT_01",
                 "section": "intro",
-                "title": "コーヒー豆パッケージ集合",
-                "subject": "定番の焙煎豆3種類を並べたカット",
+                "title": "こんがり焼けたトースト",
+                "subject": "白いパンと焼き目の付いたパンの比較",
                 "recommended_orientation": "16:9",
-                "shooting_tips": "横向きでラベルが見えるように並べる",
+                "shooting_tips": "横向きで焼き色の違いが分かるように撮る",
                 "priority": "must",
                 "fallback_mode": "ai_illustration",
-                "fallback_prompt": "木製テーブルに並ぶコーヒー豆パックのアニメ調イラスト",
+                "fallback_prompt": "白いパンとこんがり焼けたトーストが並ぶアニメ調イラスト",
             },
             {
                 "shot_id": "SHOT_02",
-                "section": "tasting",
-                "title": "ドリップ抽出のアップ",
-                "subject": "お湯を注いで豆が膨らむ様子",
+                "section": "science",
+                "title": "糖とアミノ酸の反応図解",
+                "subject": "加熱で香り分子が生まれる化学反応",
                 "recommended_orientation": "16:9",
-                "shooting_tips": "真上または斜め45度から",
+                "shooting_tips": "真上または正面からシンプルに",
                 "priority": "must",
                 "fallback_mode": "ai_illustration",
-                "fallback_prompt": "ガラスサーバーに抽出されるコーヒーのイラスト",
+                "fallback_prompt": "糖とアミノ酸が熱で反応して香ばしい香りを生む図解イラスト",
             },
             {
                 "shot_id": "SHOT_03",
-                "section": "roastery",
-                "title": "ロースタリーの外観とエリア図解",
-                "subject": "焙煎所とカフェスペースの位置関係",
+                "section": "evolution",
+                "title": "火の利用と進化の図解",
+                "subject": "栄養シグナルと生存コストのトレードオフ",
                 "recommended_orientation": "16:9",
-                "shooting_tips": "他人の顔・車ナンバーが映らない角度",
+                "shooting_tips": "余白を意識して見やすく配置",
                 "priority": "nice_to_have",
                 "fallback_mode": "map_card",
-                "fallback_prompt": "焙煎所と直売カフェの案内図解パネル",
+                "fallback_prompt": "火による調理と人類の進化を整理した図解パネル",
             },
         ],
         "lines": [
             {
                 "line_id": "L001",
-                "speaker": "host_a",
-                "text": "今日はクラフトコーヒーの焙煎による味の違いを徹底解説するぞ！",
+                "speaker": "marisa",
+                "text": "あの香ばしい焼き色、実はただ焦げてるわけじゃないんだ。",
                 "expression": "happy",
                 "shot_id": "SHOT_01",
                 "section": "intro",
@@ -125,32 +125,32 @@ def _sample_script() -> dict:
             },
             {
                 "line_id": "L002",
-                "speaker": "host_b",
-                "text": "同じ豆でも焙煎度合いで香りまでガラッと変わるのよね。",
+                "speaker": "reimu",
+                "text": "……ん？ 糖とアミノ酸が反応して香りに変わってるの？",
                 "expression": "eating",
                 "shot_id": "SHOT_02",
-                "section": "tasting",
+                "section": "science",
                 "info_card": {
-                    "title": "中深煎りブレンド",
-                    "bullets": ["酸味と苦味のバランス良好", "ハンドドリップ定番"],
-                    "rating": "4.8 / 5.0",
+                    "title": "メイラード反応",
+                    "bullets": ["糖とアミノ酸を加熱すると反応", "香気成分と褐色の色素が生成"],
+                    "rating": "栄養・安全の合図",
                 },
                 "se": "pop",
                 "pause_after_sec": 0.2,
             },
             {
                 "line_id": "L003",
-                "speaker": "host_a",
-                "text": "実は焙煎所と直売カフェは少し離れた2拠点に分かれているんだ。",
+                "speaker": "marisa",
+                "text": "火で加熱した食事は消化効率が上がって、生存に有利だったって見方だな。",
                 "expression": "smug",
                 "shot_id": "SHOT_03",
-                "section": "roastery",
+                "section": "evolution",
                 "pause_after_sec": 0.2,
             },
         ],
-        "sources": ["公式ロースタリー案内", "現地テイスティング記録"],
+        "sources": ["日本食品科学工学会解説資料", "進化生物学レビュー"],
         "bgm_credits": ["テスト用専用BGM（権利クリア）"],
-        "tags": ["クラフトコーヒー", "焙煎"],
+        "tags": ["メイラード反応", "食文化"],
     }
 
 
@@ -158,18 +158,18 @@ def test_offline_end_to_end_pipeline(tmp_path: Path, capsys) -> None:
     # 1. Config loading
     proj = load_project_config()
     layout = load_layout_config()
-    cast = load_cast_configs(["host_a", "host_b"])
-    assert proj["project"]["id"] == "commentary-video-studio"
+    cast = load_cast_configs(["marisa", "reimu", "yuyuko", "youmu"])
+    assert proj["project"]["id"] == "touhou-zatugaku"
     assert layout["canvas"]["width"] == 1920
     assert layout["canvas"]["height"] == 1080
-    assert "host_a" in cast and "host_b" in cast
+    assert all(cid in cast for cid in ("marisa", "reimu", "yuyuko", "youmu"))
 
     # 2. Take -> Matsu tier auto-detection
     assets_root = tmp_path / "assets"
-    _write_dummy_chibi_set(assets_root, "host_a", (230, 175, 45), with_blink=False)
-    _write_dummy_chibi_set(assets_root, "host_b", (210, 50, 60), with_blink=True)
-    assert detect_effective_tier(cast["host_a"], assets_root / "host_a") == "take"
-    assert detect_effective_tier(cast["host_b"], assets_root / "host_b") == "matsu"
+    _write_dummy_chibi_set(assets_root, "marisa", (230, 175, 45), with_blink=False)
+    _write_dummy_chibi_set(assets_root, "reimu", (210, 50, 60), with_blink=True)
+    assert detect_effective_tier(cast["marisa"], assets_root / "marisa") == "take"
+    assert detect_effective_tier(cast["reimu"], assets_root / "reimu") == "matsu"
 
     # 3. Export shotlist
     script_path = tmp_path / "script.json"
@@ -283,6 +283,9 @@ def test_offline_end_to_end_pipeline(tmp_path: Path, capsys) -> None:
     ]) == 0
     yt_meta = json.loads((yt_dir / "youtube_metadata.json").read_text(encoding="utf-8"))
     assert "▼権利表記・ガイドライン準拠" in yt_meta["description"]
+    assert "東方Project" in yt_meta["description"]
+    assert "上海アリス幻樂団" in yt_meta["description"]
+    assert "医師・薬剤師" in yt_meta["description"]
     assert "00:00" in yt_meta["description"]
     assert yt_meta["disclaimer_included"] is True
     thumb = Image.open(yt_dir / "thumbnail_1280x720.png")
@@ -354,7 +357,7 @@ def test_phase2b_image_and_audio_helpers(tmp_path: Path) -> None:
 
     # flip_x horizontally mirrors sprites in _load_character_sprites
     flip_root = tmp_path / "flip_assets"
-    cdir = flip_root / "host_b"
+    cdir = flip_root / "reimu"
     cdir.mkdir(parents=True)
     asym = Image.new("RGBA", (200, 200), (0, 0, 0, 0))
     ImageDraw.Draw(asym).rectangle((10, 40, 60, 160), fill=(255, 0, 0, 255))
@@ -362,7 +365,7 @@ def test_phase2b_image_and_audio_helpers(tmp_path: Path) -> None:
     asym.save(cdir / "neutral_open.png")
     layout = load_layout_config()
     cast_cfg = {
-        "host_b": {
+        "reimu": {
             "default_side": "right",
             "art_spec": {"flip_x": True},
             "expressions": {
@@ -371,7 +374,7 @@ def test_phase2b_image_and_audio_helpers(tmp_path: Path) -> None:
         }
     }
     sprites = _load_character_sprites(cast_cfg, layout, asset_root_override=flip_root)
-    loaded = np.array(sprites["host_b"]["expressions"]["neutral"]["closed_active"])
+    loaded = np.array(sprites["reimu"]["expressions"]["neutral"]["closed_active"])
     # Original opaque block was on the left side; after flip_x it must sit on the right half
     assert int(np.count_nonzero(loaded[:, : loaded.shape[1] // 2, 3])) == 0
     assert int(np.count_nonzero(loaded[:, loaded.shape[1] // 2 :, 3])) > 0
@@ -387,8 +390,8 @@ def test_phase2b_image_and_audio_helpers(tmp_path: Path) -> None:
 
 def test_ending_credit_and_music_credits(tmp_path: Path) -> None:
     assets_root = tmp_path / "assets"
-    _write_dummy_chibi_set(assets_root, "host_a", (230, 175, 45), with_blink=False)
-    _write_dummy_chibi_set(assets_root, "host_b", (210, 50, 60), with_blink=False)
+    _write_dummy_chibi_set(assets_root, "marisa", (230, 175, 45), with_blink=False)
+    _write_dummy_chibi_set(assets_root, "reimu", (210, 50, 60), with_blink=False)
 
     script_data = _sample_script()
     script_path = tmp_path / "script.json"
@@ -454,9 +457,10 @@ def test_ending_credit_and_music_credits(tmp_path: Path) -> None:
         "--asset-root", str(assets_root),
     ]) == 0
     yt_meta = json.loads((yt_dir / "youtube_metadata.json").read_text(encoding="utf-8"))
-    assert "アキラ" in yt_meta["description"]
-    assert "ハル" in yt_meta["description"]
-    assert "公式ロースタリー案内" in yt_meta["description"]
+    assert "霧雨魔理沙" in yt_meta["description"]
+    assert "博麗霊夢" in yt_meta["description"]
+    assert "上海アリス幻樂団" in yt_meta["description"]
+    assert "日本食品科学工学会解説資料" in yt_meta["description"]
     assert "テスト用専用BGM" in yt_meta["description"]
     assert yt_meta["disclaimer_included"] is True
 
@@ -647,12 +651,14 @@ def test_gemini38_tts_dry_run_and_offline_dsp(tmp_path: Path, capsys) -> None:
         synthesize_script_gemini38,
     )
 
-    # 1. validate outputs both configured Gemini 3.8 voice IDs
+    # 1. validate outputs all 4 migrated Gemini 3.8 voice IDs
     capsys.readouterr()
     assert cli_main(["validate"]) == 0
     val_out = json.loads(capsys.readouterr().out)
-    assert val_out["gemini38_voices"]["host_a"]["voice_id"] == "voice_placeholder_host_a"
-    assert val_out["gemini38_voices"]["host_b"]["voice_id"] == "voice_placeholder_host_b"
+    assert val_out["gemini38_voices"]["marisa"]["voice_id"] == "voice_vx0s6abcorjt"
+    assert val_out["gemini38_voices"]["reimu"]["voice_id"] == "voice_czgk4e74js58"
+    assert val_out["gemini38_voices"]["yuyuko"]["voice_id"] == "voice_adwcn6nfcn6p"
+    assert val_out["gemini38_voices"]["youmu"]["voice_id"] == "voice_99t8slxvb3ts"
 
     # 2. build-audio auto-selects gemini38 and returns dry_run=True
     script_data = _sample_script()
@@ -663,8 +669,8 @@ def test_gemini38_tts_dry_run_and_offline_dsp(tmp_path: Path, capsys) -> None:
     dry_out = json.loads(capsys.readouterr().out)
     assert dry_out["dry_run"] is True
     assert dry_out["provider"] == "gemini_3_8_tts"
-    assert dry_out["voices"]["host_a"]["voice_id"] == "voice_placeholder_host_a"
-    assert dry_out["voices"]["host_b"]["voice_id"] == "voice_placeholder_host_b"
+    assert dry_out["voices"]["marisa"]["voice_id"] == "voice_vx0s6abcorjt"
+    assert dry_out["voices"]["reimu"]["voice_id"] == "voice_czgk4e74js58"
 
     # 3. Create synthetic 24kHz mono harmonic voiced tone at 280 Hz (1.0s)
     rate = 24000
@@ -678,24 +684,32 @@ def test_gemini38_tts_dry_run_and_offline_dsp(tmp_path: Path, capsys) -> None:
         wf.setframerate(rate)
         wf.writeframes(pcm.tobytes())
 
-    cast = load_cast_configs(["host_a", "host_b"])
-    host_b_out = tmp_path / "host_b_dsp.wav"
-    apply_character_dsp(raw_wav, host_b_out, cast["host_b"]["voice_gemini38"]["dsp"])
-    with wave.open(str(host_b_out), "rb") as wf:
+    cast = load_cast_configs(["marisa", "reimu", "yuyuko", "youmu"])
+    reimu_out = tmp_path / "reimu_dsp.wav"
+    apply_character_dsp(raw_wav, reimu_out, cast["reimu"]["voice_gemini38"]["dsp"])
+    with wave.open(str(reimu_out), "rb") as wf:
         assert wf.getframerate() == 48000 and wf.getnchannels() == 2
-    snd_r = parselmouth.Sound(str(host_b_out)).convert_to_mono()
+    snd_r = parselmouth.Sound(str(reimu_out)).convert_to_mono()
     freqs_r = snd_r.to_pitch(pitch_floor=100.0, pitch_ceiling=600.0).selected_array["frequency"]
     voiced_r = freqs_r[freqs_r > 0.0]
     assert voiced_r.size > 0
     med_r = float(np.median(voiced_r))
-    assert 288.0 <= med_r <= 302.0, f"Expected host_b +5% shift (~294 Hz), got {med_r:.1f} Hz"
+    assert 288.0 <= med_r <= 302.0, f"Expected reimu +5% shift (~294 Hz), got {med_r:.1f} Hz"
 
-    host_a_out = tmp_path / "host_a_dsp.wav"
-    apply_character_dsp(raw_wav, host_a_out, cast["host_a"]["voice_gemini38"]["dsp"])
-    with wave.open(str(host_a_out), "rb") as wf:
+    marisa_out = tmp_path / "marisa_dsp.wav"
+    apply_character_dsp(raw_wav, marisa_out, cast["marisa"]["voice_gemini38"]["dsp"])
+    with wave.open(str(marisa_out), "rb") as wf:
         assert wf.getframerate() == 48000 and wf.getnchannels() == 2
-    dur_m = get_audio_duration(host_a_out)
-    assert 0.86 <= dur_m <= 0.98, f"Expected host_a 1.08x duration (~0.926s), got {dur_m:.3f}s"
+    dur_m = get_audio_duration(marisa_out)
+    assert 0.86 <= dur_m <= 0.98, f"Expected marisa 1.08x duration (~0.926s), got {dur_m:.3f}s"
+
+    for cid in ("yuyuko", "youmu"):
+        native_out = tmp_path / f"{cid}_dsp.wav"
+        apply_character_dsp(raw_wav, native_out, cast[cid]["voice_gemini38"]["dsp"])
+        with wave.open(str(native_out), "rb") as wf:
+            assert wf.getframerate() == 48000 and wf.getnchannels() == 2
+        dur_n = get_audio_duration(native_out)
+        assert 0.94 <= dur_n <= 1.06, f"Expected {cid} 1.00x duration (~1.0s), got {dur_n:.3f}s"
 
     # 4. reprocess_dsp_only uses pre-populated _cache_raw with 0 API calls
     mini_data = dict(script_data)
@@ -726,8 +740,8 @@ def test_thumbnail_template_presets_and_modes(tmp_path: Path) -> None:
     from src.youtube_kit import build_mobile_preview_sheet, generate_thumbnail_template
 
     assets_root = tmp_path / "assets"
-    _write_dummy_chibi_set(assets_root, "host_a", (240, 190, 60))
-    _write_dummy_chibi_set(assets_root, "host_b", (215, 55, 65))
+    _write_dummy_chibi_set(assets_root, "marisa", (240, 190, 60))
+    _write_dummy_chibi_set(assets_root, "reimu", (215, 55, 65))
 
     # Synthetic landscape photo & transparent inset PNG
     photo_p = tmp_path / "bg_photo.png"
@@ -995,12 +1009,12 @@ def test_category_a_improvements(tmp_path: Path, monkeypatch) -> None:
         }
     )
     assets_root = tmp_path / "assets_a"
-    _write_dummy_chibi_set(assets_root, "host_a", (230, 175, 45))
-    _write_dummy_chibi_set(assets_root, "host_b", (210, 50, 60))
+    _write_dummy_chibi_set(assets_root, "marisa", (230, 175, 45))
+    _write_dummy_chibi_set(assets_root, "reimu", (210, 50, 60))
     p10 = tmp_path / "SHOT_01.png"
     Image.new("RGB", (1280, 720), (200, 120, 40)).save(p10)
     midx = MediaIndex(
-        episode_id="01_sample_topic",
+        episode_id="01_maillard_reaction",
         media_dir=str(tmp_path),
         matches=[MediaMatch(shot_id="SHOT_01", status="matched_photo", local_path=str(p10))],
     )
@@ -1018,18 +1032,18 @@ def test_category_a_improvements(tmp_path: Path, monkeypatch) -> None:
     assert len(yt_out["title_patterns"]) == 3
     assert "・https://" not in yt_out["description"]
     assert "  https://example.com/audio/bright_morning" in yt_out["description"]
-    assert "クラフトコーヒー" in yt_out["tags"]
-    assert "焙煎" in yt_out["tags"]
+    assert "メイラード反応" in yt_out["tags"]
+    assert "食文化" in yt_out["tags"]
     assert Image.open(yt_out["thumbnail_path"]).size == (1280, 720)
 
     # A-7: Independent listener expression + smooth slow speaking bounce + continuous shot spans + centered badge
-    dl_default = DialogueLine(line_id="X1", speaker="host_b", text="hi", expression="happy", shot_id="SHOT_01")
-    assert _resolve_character_expression("host_b", dl_default) == "happy"
-    assert _resolve_character_expression("host_a", dl_default) == "neutral"
-    dl_custom = DialogueLine(line_id="X2", speaker="host_b", text="hi", expression="surprised", listener_expression="smug", shot_id="SHOT_01")
-    assert _resolve_character_expression("host_a", dl_custom) == "smug"
-    dl_map = DialogueLine(line_id="X3", speaker="host_b", text="hi", expression="happy", cast_expressions={"host_a": "troubled"}, shot_id="SHOT_01")
-    assert _resolve_character_expression("host_a", dl_map) == "troubled"
+    dl_default = DialogueLine(line_id="X1", speaker="reimu", text="hi", expression="happy", shot_id="SHOT_01")
+    assert _resolve_character_expression("reimu", dl_default) == "happy"
+    assert _resolve_character_expression("marisa", dl_default) == "neutral"
+    dl_custom = DialogueLine(line_id="X2", speaker="reimu", text="hi", expression="surprised", listener_expression="smug", shot_id="SHOT_01")
+    assert _resolve_character_expression("marisa", dl_custom) == "smug"
+    dl_map = DialogueLine(line_id="X3", speaker="reimu", text="hi", expression="happy", cast_expressions={"marisa": "troubled"}, shot_id="SHOT_01")
+    assert _resolve_character_expression("marisa", dl_map) == "troubled"
 
     b_vals = [_compute_speaker_bounce_px(f, speech_frames=60, fps=30, bounce_px=10, bounce_hz=0.75) for f in range(60)]
     assert b_vals[0] == 0 and max(b_vals) == 10 and b_vals[-1] == 0
@@ -1037,9 +1051,9 @@ def test_category_a_improvements(tmp_path: Path, monkeypatch) -> None:
     assert max(abs(b_vals[i + 1] - b_vals[i]) for i in range(len(b_vals) - 1)) <= 2
 
     plans_dummy = [
-        {"line": DialogueLine(line_id="S1", speaker="host_a", text="a", shot_id="SHOT_01"), "start_frame": 0, "n_frames": 100},
-        {"line": DialogueLine(line_id="S2", speaker="host_b", text="b", shot_id="SHOT_01"), "start_frame": 100, "n_frames": 150},
-        {"line": DialogueLine(line_id="S3", speaker="host_a", text="c", shot_id="SHOT_02"), "start_frame": 250, "n_frames": 80},
+        {"line": DialogueLine(line_id="S1", speaker="marisa", text="a", shot_id="SHOT_01"), "start_frame": 0, "n_frames": 100},
+        {"line": DialogueLine(line_id="S2", speaker="reimu", text="b", shot_id="SHOT_01"), "start_frame": 100, "n_frames": 150},
+        {"line": DialogueLine(line_id="S3", speaker="marisa", text="c", shot_id="SHOT_02"), "start_frame": 250, "n_frames": 80},
     ]
     assert _compute_shot_run_spans(plans_dummy) == [(0, 250), (0, 250), (250, 80)]
 
@@ -1054,13 +1068,13 @@ def test_category_a_improvements(tmp_path: Path, monkeypatch) -> None:
     px0, py0, pw, ph = int(sub_c["panel_x"]), int(sub_c["panel_y"]), int(sub_c["panel_width"]), int(sub_c["panel_height"])
     by_mid = int(sub_c["badge_y"]) + int(sub_c["badge_height"]) // 2
 
-    # host_a (left speaker) -> badge on left side only
-    dl_left = DialogueLine(line_id="XM", speaker="host_a", text="一行テスト", expression="happy", shot_id="SHOT_01")
+    # marisa (left speaker) -> badge on left side only
+    dl_left = DialogueLine(line_id="XM", speaker="marisa", text="一行テスト", expression="happy", shot_id="SHOT_01")
     ov_m = _render_ui_overlay(ep_script_a, dl_left, "テスト章", cast_cfgs_a, layout)
     assert ov_m.getpixel((px0 + 60, by_mid))[3] == 255
     assert ov_m.getpixel((px0 + pw - 60, by_mid))[3] == 0
 
-    # host_b (right speaker) -> badge on right side only
+    # reimu (right speaker) -> badge on right side only
     ov_r = _render_ui_overlay(ep_script_a, dl_default, "テスト章", cast_cfgs_a, layout)
     assert ov_r.getpixel((px0 + pw - 60, by_mid))[3] == 255
     assert ov_r.getpixel((px0 + 60, by_mid))[3] == 0
@@ -1075,7 +1089,7 @@ def test_category_a_improvements(tmp_path: Path, monkeypatch) -> None:
     for tag, txt in test_lines:
         ov_t = _render_ui_overlay(
             ep_script_a,
-            DialogueLine(line_id=tag, speaker="host_b", text=txt, expression="happy", shot_id="SHOT_01"),
+            DialogueLine(line_id=tag, speaker="reimu", text=txt, expression="happy", shot_id="SHOT_01"),
             "テスト章",
             cast_cfgs_a,
             layout,
@@ -1146,8 +1160,8 @@ def test_category_b_audio_limiter_and_ending_balance(tmp_path: Path) -> None:
 
     # 2. Verify render_episode limits overlapping voice + BGM + loud SE and matches ending loudness
     assets_root = tmp_path / "assets_b"
-    _write_dummy_chibi_set(assets_root, "host_a", (230, 175, 45))
-    _write_dummy_chibi_set(assets_root, "host_b", (210, 50, 60))
+    _write_dummy_chibi_set(assets_root, "marisa", (230, 175, 45))
+    _write_dummy_chibi_set(assets_root, "reimu", (210, 50, 60))
 
     audio_dir = tmp_path / "audio_b"
     _write_tone_wav(audio_dir / "L001.wav", duration_sec=1.5, amp=0.28, freq=440.0)
@@ -1164,7 +1178,7 @@ def test_category_b_audio_limiter_and_ending_balance(tmp_path: Path) -> None:
 
     script_obj = EpisodeScript.model_validate(_sample_script())
     media_idx = MediaIndex(
-        episode_id="01_sample_topic",
+        episode_id="01_maillard_reaction",
         media_dir=str(tmp_path),
         matches=[MediaMatch(shot_id="SHOT_01", status="fallback_needed")],
     )
@@ -1379,8 +1393,8 @@ def test_opening_sequence_preview_and_post_hook_insertion(tmp_path: Path) -> Non
 
     # 3. Post-hook OP insertion inside render_episode
     assets_root = tmp_path / "assets_op_ep"
-    _write_dummy_chibi_set(assets_root, "host_a", (230, 175, 45))
-    _write_dummy_chibi_set(assets_root, "host_b", (210, 50, 60))
+    _write_dummy_chibi_set(assets_root, "marisa", (230, 175, 45))
+    _write_dummy_chibi_set(assets_root, "reimu", (210, 50, 60))
     audio_dir = tmp_path / "audio_op_ep"
     for lid in ("L001", "L002", "L003"):
         _write_synthetic_wav(audio_dir / f"{lid}.wav", duration_sec=0.8)
@@ -1388,7 +1402,7 @@ def test_opening_sequence_preview_and_post_hook_insertion(tmp_path: Path) -> Non
     _write_synthetic_wav(main_bgm, duration_sec=2.0)
 
     media_idx = MediaIndex(
-        episode_id="01_sample_topic",
+        episode_id="01_maillard_reaction",
         media_dir=str(tmp_path),
         matches=[MediaMatch(shot_id="SHOT_01", status="fallback_needed")],
     )
