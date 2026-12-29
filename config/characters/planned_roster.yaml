@@ -1,0 +1,9 @@
+# 追加予定キャスト・コンビ一覧（必要に応じて追記）
+# 新キャラを実装したら config/characters/<char_id>.yaml を作成し、status を active へ更新する。
+
+pairs:
+  - pair_id: main_duo
+    members: [host_a, host_b]
+    status: template_ready
+    recommended_topics: "メイン解説・比較検証・雑学全般"
+    notes: "新チャンネル立ち上げ時に自分のキャラID・設定へリネーム／差し替えしてください。"

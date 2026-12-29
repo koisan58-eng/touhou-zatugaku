@@ -1,0 +1,391 @@
+canvas:
+  width: 1920
+  height: 1080
+  fps: 30
+  background_color: [18, 22, 30]
+
+main_visual:
+  # Full-frame 16:9 canvas; portrait media gets blurred 16:9 backdrop + centered crisp foreground
+  x: 0
+  y: 0
+  width: 1920
+  height: 1080
+  ken_burns_zoom_max: 1.06
+  portrait_blur_radius: 28
+  portrait_backdrop_dim: 0.45
+
+map_card:
+  # Optional normalized polygon [[x, y], ...] (height = 1.0) for regional channels;
+  # leave empty to render a clean blueprint radar/grid area map.
+  label: "AREA MAP"
+  polygon: []
+
+characters:
+  left_slot:
+    anchor_x: 182
+    bottom_y: 1102
+    target_height: 580
+    speaker_bounce_px: 10
+    speaker_bounce_hz: 0.75
+    inactive_brightness: 0.78
+  right_slot:
+    anchor_x: 1738
+    bottom_y: 1102
+    target_height: 580
+    speaker_bounce_px: 10
+    speaker_bounce_hz: 0.75
+    inactive_brightness: 0.78
+
+subtitle:
+  panel_x: 385
+  panel_y: 822
+  panel_width: 1150
+  panel_height: 236
+  panel_radius: 22
+  panel_bg_rgba: [15, 18, 26, 212]
+  panel_border_rgba: [255, 255, 255, 85]
+  badge_align: speaker_side
+  badge_inset_x: 24
+  badge_x: 409
+  badge_y: 742
+  badge_height: 72
+  badge_font_size: 44
+  badge_padding_x: 28
+  text_font_size: 52
+  text_line_spacing: 12
+  outline_width: 5
+  max_chars_per_line: 21
+
+chapter_badge:
+  x: 32
+  y: 26
+  padding_x: 28
+  padding_y: 15
+  font_size: 38
+  bg_rgba: [20, 26, 38, 210]
+  accent_rgb: [245, 185, 66]
+  text_rgb: [255, 255, 255]
+
+info_card:
+  x: 1108
+  y: 26
+  width: 780
+  padding: 26
+  bg_rgba: [14, 18, 28, 235]
+  border_rgb: [245, 185, 66]
+  title_font_size: 40
+  body_font_size: 34
+
+audio_mix:
+  bgm_default_volume: 0.14
+  bgm_ducked_volume: 0.06
+  se_volume: 0.55
+  fade_in_sec: 0.6
+  fade_out_sec: 1.0
+  master_limiter_limit: 0.82
+  ending_voice_gain_db: -1.0
+
+ending_screen:
+  version: "v1"
+  style: pop_bright
+  purpose: youtube_end_screen
+  title_text: "ご視聴ありがとうございました！"
+  show_top_cta_pill: false
+  cta_text: "チャンネル登録・高評価・コメントよろしくお願いします！"
+  video_slots: 1
+  subscribe_tagline: "次回も楽しくわかりやすく解説をお届け！"
+  cta_bubble_enabled: true
+  cta_bubble_lines:
+    - "「面白かった！役に立った！」と思ったら"
+    - "高評価＆チャンネル登録で応援してね！"
+  action_badges_enabled: true
+  action_badge_arrow_size: 28.0
+  action_badge_left_text: "高評価で応援！"
+  action_badge_right_text: "チャンネル登録はこちら！"
+  voice_path: "assets/end_screen/voice/ending_voice_master.wav"
+  bgm_volume_with_voice: 0.085
+  bgm_volume_no_voice: 0.35
+  tea_anim_dir: "assets/end_screen/ending_anim"
+  tea_target_height: 381
+  tea_max_width: 508
+  tea_left_x: 44
+  tea_bottom_y: 1042
+  tea_frame_style: "rounded_card"
+  tea_frame_radius: 22
+  tea_frame_mat_width: 5
+  tea_frame_border_width: 4
+  tea_shadow_mode: "auto"
+  tea_bliss_sparkles: true
+  tea_steam_points: []
+  stop_motion_cycle_sec: 3.0
+  prop_target_size: 176
+  prop_offset_x: 108
+  credit_mode: "music_only_minimal"
+  credit_right_margin: 56
+  credit_bottom_margin: 34
+  credit_box_align: "right"
+  credit_box_right_margin: 50
+  credit_box_max_width: 1090
+  credit_box_padding_x: 22
+  credit_box_padding_y: 14
+  character_height: 385
+  left_anchor_x: 195
+  right_anchor_x: 1725
+
+thumbnail:
+  version: "v1"
+  width: 1280
+  height: 720
+  default_preset: "basic_split"
+  font_candidates:
+    - "/usr/share/fonts/opentype/noto/NotoSansCJK-Black.ttc"
+    - "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
+    - "/usr/share/fonts/opentype/ipafont-gothic/ipagp.ttf"
+  safe_area:
+    duration_badge_box: [1088, 634, 1268, 708]
+    text_max_x: 785
+    text_max_y: 590
+  default_tag: "徹底解説"
+  default_subcopy: "わかりやすく本音で解説！"
+  auto_boost_digits: true
+  emphasis_scale: 1.22
+  characters:
+    default_mode: "dual" # dual | single_left | single_right | none
+    left_char_id: "host_a"
+    right_char_id: "host_b"
+    left_expression: "smug"
+    left_mouth: "open"
+    right_expression: "surprised"
+    right_mouth: "open"
+    prefer_thumb_pose: true
+    sprite_height: 470
+    bottom_overflow_px: 145
+    left_center_x: 148
+    right_center_x: 1122
+    sticker_outline_px: 9
+    sticker_outline_rgb: [255, 255, 255]
+    shadow_offset: [5, 7]
+    shadow_blur: 10
+    shadow_alpha: 135
+  inset:
+    center_x: 492
+    center_y: 610
+    max_width: 222
+    max_height: 184
+    rotate_deg: -6.0
+    sticker_outline_px: 6
+    sticker_outline_rgb: [255, 255, 255]
+    shadow_alpha: 125
+  watermark:
+    # Optional logo PNG (image_path) or normalized polygon [[x, y], ...]
+    image_path: ""
+    polygon: []
+    right_margin: 34
+    top_margin: 30
+    height: 192
+    fill_rgba: [255, 255, 255, 220]
+    outline_rgba: [24, 50, 102, 125]
+    outline_width: 2
+    shadow_alpha: 135
+  presets:
+    basic_split:
+      layout_mode: "diagonal_split"
+      border_width: 14
+      left_border_rgb: [24, 50, 102]
+      right_border_rgb: [198, 40, 40]
+      photo_inner_trim_px: 4
+      photo_inner_trim_rgb: [255, 255, 255]
+      panel_top_x: 752
+      panel_bottom_x: 602
+      panel_top_rgb: [255, 255, 255]
+      panel_bottom_rgb: [244, 247, 252]
+      photo_zone_center_x: 0.74
+      photo_saturation: 1.14
+      photo_contrast: 1.07
+      photo_brightness: 1.02
+      photo_sharpness: 1.15
+      show_speedlines: true
+      speedlines_alpha: 56
+      show_sparkles: true
+      show_watermark: false
+      tag:
+        style: "navy_pill"
+        x: 0
+        y: 22
+        height: 80
+        padding_left: 44
+        padding_right: 46
+        font_size: 40
+        bg_rgb: [24, 50, 102]
+        border_rgb: [255, 255, 255]
+        border_width: 5
+        text_rgb: [255, 255, 255]
+      headline_top:
+        x: 42
+        y: 116
+        max_width: 750
+        font_size: 108
+        min_font_size: 64
+        fill_gradient:
+          - [255, 248, 142]
+          - [252, 206, 56]
+          - [224, 140, 14]
+        inner_stroke_px: 10
+        inner_stroke_rgb: [26, 20, 16]
+        outer_stroke_px: 15
+        outer_stroke_rgb: [244, 194, 62]
+        shadow_offset: [4, 7]
+        shadow_blur: 6
+        shadow_alpha: 130
+      headline_main:
+        x: 42
+        y: 262
+        max_width: 750
+        font_size: 98
+        min_font_size: 58
+        fill_gradient:
+          - [255, 255, 255]
+          - [250, 250, 252]
+          - [238, 240, 245]
+        inner_stroke_px: 9
+        inner_stroke_rgb: [24, 18, 18]
+        outer_stroke_px: 17
+        outer_stroke_rgb: [190, 28, 32]
+        shadow_offset: [4, 7]
+        shadow_blur: 6
+        shadow_alpha: 130
+      subcopy:
+        style: "slanted_bar"
+        x_start: 245
+        text_min_x_with_left_char: 332
+        y: 416
+        height: 74
+        max_width: 560
+        font_size: 42
+        min_font_size: 26
+        bg_left_rgb: [204, 34, 38]
+        bg_right_rgb: [172, 22, 28]
+        text_rgb: [255, 255, 255]
+        text_stroke_px: 3
+        text_stroke_rgb: [95, 10, 14]
+        slant_dx: 20
+        shadow_alpha: 95
+    sizzle_full:
+      layout_mode: "full_scrim"
+      border_width: 14
+      gold_border_stops:
+        - [245, 217, 126]
+        - [184, 134, 43]
+        - [236, 196, 94]
+        - [156, 108, 28]
+      scrim_rgb: [26, 14, 6]
+      scrim_left_alpha: 230
+      scrim_mid_x: 0.48
+      scrim_end_x: 0.78
+      vignette_alpha: 85
+      photo_zone_center_x: 0.58
+      photo_saturation: 1.24
+      photo_contrast: 1.11
+      photo_brightness: 1.02
+      photo_sharpness: 1.18
+      show_speedlines: false
+      show_sparkles: true
+      show_watermark: false
+      tag:
+        style: "crimson_gold_ribbon"
+        x: 0
+        y: 26
+        height: 76
+        padding_left: 42
+        padding_right: 54
+        font_size: 38
+        bg_left_rgb: [152, 18, 24]
+        bg_right_rgb: [196, 30, 36]
+        border_rgb: [242, 204, 106]
+        border_width: 4
+        text_rgb: [255, 255, 255]
+      headline_top:
+        x: 46
+        y: 116
+        max_width: 720
+        font_size: 108
+        min_font_size: 64
+        fill_gradient:
+          - [255, 252, 190]
+          - [255, 216, 78]
+          - [228, 152, 24]
+        inner_stroke_px: 9
+        inner_stroke_rgb: [48, 16, 6]
+        outer_stroke_px: 15
+        outer_stroke_rgb: [122, 30, 14]
+        shadow_offset: [4, 8]
+        shadow_blur: 10
+        shadow_alpha: 195
+      headline_main:
+        x: 46
+        y: 260
+        max_width: 720
+        font_size: 96
+        min_font_size: 56
+        fill_gradient:
+          - [255, 255, 255]
+          - [255, 250, 240]
+          - [248, 232, 205]
+        inner_stroke_px: 9
+        inner_stroke_rgb: [64, 14, 10]
+        outer_stroke_px: 15
+        outer_stroke_rgb: [36, 10, 6]
+        shadow_offset: [4, 8]
+        shadow_blur: 10
+        shadow_alpha: 205
+      subcopy:
+        style: "gold_trim_ribbon"
+        x_start: 245
+        text_min_x_with_left_char: 332
+        y: 416
+        height: 72
+        max_width: 560
+        font_size: 40
+        min_font_size: 26
+        bg_left_rgb: [138, 16, 20]
+        bg_right_rgb: [182, 26, 32]
+        trim_rgb: [236, 196, 94]
+        text_rgb: [255, 255, 255]
+        text_stroke_px: 3
+        text_stroke_rgb: [68, 10, 10]
+        shadow_alpha: 145
+
+opening_sequence:
+  enabled: false
+  version: "v1"
+  insert_mode: "after_hook"       # after_hook | before_intro | disabled
+  default_hook_lines: 4
+  video_path: "assets/op/op_base_silent.mp4"
+  duration_sec: 6.0
+  bgm_path: "assets/audio/bgm/op_bgm.mp3"
+  bgm_start_sec: 0.0
+  bgm_volume: 0.22
+  bgm_fade_in_sec: 0.05
+  se_path: "assets/audio/se/chapter.wav"
+  se_delay_sec: 0.06
+  se_volume: 0.55
+  fade_in_sec: 0.20
+  fade_out_sec: 0.90
+  overlay:
+    show_subtitle_pill: true
+    show_watermark: false
+    watermark_image: ""
+    watermark_polygon: []
+    subtitle_font_size: 44
+    title_font_size: 126
+    badge_x: 32
+    badge_y: 884
+    badge_height: 168
+    badge_num_font_size: 60
+    badge_main_font_size: 66
+    badge_sub_font_size: 46
+    badge_max_width: 820
+    overlay_fade_in_start_sec: 0.12
+    overlay_fade_in_dur_sec: 0.28
+    badge_fade_in_start_sec: 2.75
+    badge_fade_in_dur_sec: 0.30

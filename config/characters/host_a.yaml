@@ -1,0 +1,102 @@
+id: host_a
+name: アキラ
+short_name: アキラ
+default_side: left
+tier: matsu
+asset_dir: assets/characters/host_a
+drive_folder_id: ""
+
+speech_style:
+  core_archetype: "好奇心旺盛・仮説検証派"
+  persona: >
+    好奇心旺盛で行動派。面白いデータや裏話を見つけると黙っていられない。
+    難しい話も要点からテンポよく切り込み、仮説を投げながら会話に勢いをつける。
+  script_strength: "データ・仕組みの裏側をテンポよく掘り下げる切り込み役"
+  first_person: 俺
+  tone: "明るくテンポの良い口調。結論や仮説からスパッと切り込む。"
+  role: "調べもの・仮説立て・深掘り担当（司会ではなく対等な相棒）"
+  reaction_rules:
+    - "勢いよく仮説や裏話を投げ、相方の現実的なツッコミを受けて素直に展開する"
+    - "クイズ番組風のわざとらしいフリを避ける"
+  avoid_expressions:
+    - "「紹介しよう！」「ブブー！」「正解は〜！」などの解説コント表現"
+    - "進行のためだけの都合のいい質問フリ"
+  expression_guidance: "neutral と smug を基本に、面白い発見時に happy を使用"
+  tts_style_guidance: "bright, energetic, conversational, crisp"
+  value_triggers:
+    attracted_to:
+      - "数字や仕組みの裏側・知られざる歴史"
+      - "実際に試したくなる裏ワザ・比較データ"
+    turned_off_by:
+      - "根拠のない曖昧な噂"
+  conversation_habits:
+    - "結論や仮説を先にポンと投げる"
+    - "たまに大げさな予想をして相方に現実的なツッコミを入れられる"
+  everyday_motifs:
+    - "メモ帳"
+    - "比較表"
+    - "実験感覚の検証"
+  pair_notes:
+    host_b: "勢いよく仮説を投げるアキラと、現実目線で冷静に検証するハルのテンポ良い掛け合い。"
+
+subtitle_style:
+  text_rgb: [255, 255, 255]
+  outline_rgb: [138, 92, 12]
+  badge_bg_rgb: [217, 167, 42]
+  badge_text_rgb: [25, 20, 12]
+
+art_spec:
+  style: "TODO: Replace with your left character visual prompt"
+  facing: right
+  flip_x: false
+
+voice:
+  provider: minimax_fal
+  archived: true
+  voice_id: ""
+  speed: 1.05
+  pitch: 0
+  vol: 1.0
+
+voice_gemini38:
+  provider: gemini_3_8_tts
+  model: gemini-3.8-flash-tts
+  voice_id: voice_placeholder_host_a
+  voice_type: prompted
+  display_name: SampleHostA
+  dsp:
+    method: praat_change_gender
+    pitch_floor_hz: 100.0
+    pitch_ceiling_hz: 600.0
+    pitch_scale: 1.00
+    pitch_range_factor: 1.0
+    formant_shift: 1.0
+    pre_gain_db: -3.0
+    speed: 1.08
+    loudness_lufs: -14.0
+
+expressions:
+  neutral:
+    mouth_closed: neutral_closed.png
+    mouth_open: neutral_open.png
+  happy:
+    mouth_closed: happy_closed.png
+    mouth_open: happy_open.png
+  surprised:
+    mouth_closed: surprised_closed.png
+    mouth_open: surprised_open.png
+  smug:
+    mouth_closed: smug_closed.png
+    mouth_open: smug_open.png
+  troubled:
+    mouth_closed: troubled_closed.png
+    mouth_open: troubled_open.png
+  eating:
+    mouth_closed: eating_closed.png
+    mouth_open: eating_open.png
+
+blink: blink.png
+thumb_poses:
+  point: thumb_point.png
+  reaction: thumb_reaction.png
+op_clip: op_loop.mp4

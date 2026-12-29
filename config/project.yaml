@@ -1,0 +1,144 @@
+project:
+  id: commentary-video-studio
+  provisional_channel_name: My Commentary Studio
+  channel_subtitle: わかりやすい掛け合い解説チャンネル
+  channel_format: "{short_name}｜{subtitle}"
+  workflow_mode: script_first
+  github_repo: "<YOUR_GITHUB_OWNER>/<YOUR_REPO_NAME>"
+  concept: >
+    専門知識や一次体験・現地取材をもとに、2人のキャラクターの自然な掛け合いで
+    「知って面白い・試してみたくなる」解説動画を届けるチャンネル。
+  target_audience: >
+    テーマに興味がある初見視聴者からコアファンまで、テンポよく楽しく学べる視聴者層
+  engagement_priority:
+    primary:
+      - チャンネル登録
+      - 高評価（いいね）
+    secondary:
+      - 気軽な感想コメント
+  script_guidelines:
+    style_guide_path: "config/characters/script_style_guide.md"
+    character_schema_path: "config/characters/_schema.yaml"
+    planned_roster_path: "config/characters/planned_roster.yaml"
+    single_source_note: "キャラ固有ルールは config/characters/<char>.yaml、ペア別相性は script_style_guide.md を正本とする"
+    concept: "司会・解説コント感を排した自然体な掛け合い（距離感や価値観のズレを見どころにする）"
+    viewer_balance: "キャラの個性を活かしつつ、初見視聴者が不快にならない・内輪ネタ過多にならない範囲に留める"
+    two_step_workflow: true
+    workflow_steps:
+      - "Step 1（掛け合い設計メモ）：出演2キャラの value_triggers / pair_notes に基づき、各自の食いつきネタ・見せ場2〜3箇所・info_card行きの硬いデータを先に仕分ける"
+      - "Step 2（セリフ執筆＆リズム仕上げ）：見せ場を核に解説を雑談へ溶かし、短文ラリーと間（pause_after_sec）で緩急を整える"
+    anti_patterns:
+      - "司会進行役と聞き手役・ボケとツッコミの役割固定"
+      - "クイズ番組風のわざとらしい掛け合い（「紹介しよう！」「ブブー！」「正解は〜！」等）"
+      - "進行アシスト目的だけの「都合のいい質問フリ」（「で、次はどうなの？」「どうやって使うの？」等）"
+      - "過剰な驚愕・大げさなツッコミや不自然な説明セリフ"
+    topic_transition_rule: "話題転換は①決めつけ・先読み型、②脱線・連想回収型（everyday_motifs）、③主導権の奪い合い型 の3パターンを軸にする"
+    rhythm_rule: "情報行（35〜55字）と短文ラリー（5〜20字 × 2〜4往復）を組み合わせ、1セクションに最低1回は緩急を入れる"
+    line_length_target_chars: "情報行は1〜2文・35〜55字前後を目安（60字超を極力避け、1行に事実1〜2点まで）"
+    avoid_consecutive_same_speaker: true
+    telop_rules: "subtitle・章タイトル・info_cardは短くキャッチーにし、硬い数値・スペックはinfo_cardへ集約する"
+    end_card_exception:
+      rule: "本編は自然体な掛け合いを徹底し、本編最後の1〜2セリフのみチャンネル統一の定型締めを使用可"
+      default_closing_examples:
+        host_a: "それでは、また次の動画でお会いしよう！"
+        host_b: "それじゃあ、また次回の解説でね！"
+    outro_rule: "登録・高評価の呼びかけは終了画面音声へ一本化し、本編outroでくどく重複させない"
+
+youtube:
+  genre_tag: "徹底解説"
+  title_template_a: "【{genre_tag}】{main_hook}｜{title}"
+  title_template_b: "「{title}」の魅力を徹底解説！{sub_hook}【{cast_label}】"
+  title_template_c: "なぜ「{title}」は奥深いのか？{main_hook}【{genre_tag}】"
+  description_intro_template: "「{title}」をわかりやすく掘り下げて解説する動画です！"
+  description_cta: "面白かったら、高評価・チャンネル登録で応援していただけると嬉しいです！（感想コメントもお気軽にどうぞ）"
+  base_tags:
+    - "解説動画"
+    - "雑学"
+  auto_extract_keywords: []
+
+drive:
+  parent_video_root_id: ""
+  project_root_name: "動画生成/<新チャンネル名>"
+  project_root_id: ""
+  folders:
+    rules_doc_id: ""
+    production_handoff_doc_id: ""
+    assets_root_id: ""
+    characters_id: ""
+    audio_id: ""
+    bgm_id: ""
+    se_id: ""
+    templates_id: ""
+    footage_root_id: ""
+    production_root_id: ""
+    archive_root_id: ""
+
+video_spec:
+  width: 1920
+  height: 1080
+  fps: 30
+  container: mp4
+  video_codec: libx264
+  pixel_format: yuv420p
+  audio_codec: aac
+  audio_sample_rate: 48000
+  target_lufs: -14.0
+  standing_art_size: 2048
+  scene_fallback_width: 1376
+  scene_fallback_height: 768
+  thumbnail_width: 1280
+  thumbnail_height: 720
+
+models:
+  script_model: gemini-4-neon
+  vision_model: gemini-2.5-flash
+  image_model: gemini-3-pro-image
+  bg_remove_endpoint: fal-ai/birefnet/v2
+  tts_provider: gemini_3_8_tts
+  gemini_tts_model: gemini-3.8-flash-tts
+  tts_endpoint: fal-ai/minimax/speech-2.8-turbo
+  voice_design_endpoint: fal-ai/minimax/voice-design
+  bgm_endpoint: CassetteAI/music-generator
+  bgm_fallback_endpoint: fal-ai/stable-audio-25/text-to-audio
+  se_endpoint: fal-ai/elevenlabs/sound-effects/v2
+
+pricing_estimates_usd:
+  voice_design_per_voice: 3.00
+  gemini38_tts_per_1k_chars: 0.048
+  tts_per_1k_chars: 0.06
+  gemini_pro_image_per_image: 0.134
+  birefnet_per_image: 0.01
+  cassetteai_bgm_per_min: 0.02
+  stable_audio_25_per_track: 0.20
+  elevenlabs_sfx_per_sec: 0.002
+  jpy_per_usd: 155.0
+
+compliance:
+  cast_credit_suffix: ""
+  ending_credit_label: "出演・制作"
+  ending_credit_note: "※キャラクター立ち絵・音声はオリジナル制作／使用素材の権利表記は概要欄を参照"
+  disclaimer: |
+    ※本動画のキャラクター立ち絵および音声の一部はAIツールを活用して制作しています。
+    ※第三者の著作物・公式素材・音源の無断使用は行っていません。
+  youtube_checklist:
+    - 一次情報・実体験・独自リサーチに基づくオリジナル視点を盛り込む
+    - リアルに見えるAI生成写真・映像を含む場合は YouTube Studio の「AI の使用」を「はい」に設定する
+    - テンプレート丸読みの量産を避け、毎話固有の構成・比較データ・見どころを入れる
+    - 使用BGM・SE・画像素材の権利クリア状況（商用可・クレジット要否）を概要欄へ記載する
+
+audio_policy:
+  mode: hybrid_ai_and_free
+  default_credits:
+    - "本編BGM・SE：オリジナル音源（商用利用可）"
+  ending_credit_bgm:
+    role: youtube_end_screen
+    title: ""
+    provider: ""
+    url: ""
+    default_duration_sec: 13.0
+    default_start_sec: 0.0
+    bgm_volume_with_voice: 0.085
+    bgm_volume_no_voice: 0.35
+  forbidden_actions:
+    - 外部フリー音源や第三者著作物をAI生成・編集・学習APIへ投入しない
+    - クレジット必須素材の表記を概要欄・エンド画面から省略しない

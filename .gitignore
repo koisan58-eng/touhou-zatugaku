@@ -1,0 +1,46 @@
+# Secrets & environment
+.env
+.env.*
+*.key
+*.pem
+
+# Generated / temporary media & caches (store deliverables in Google Drive!)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.aac
+build/
+cache/
+tmp/
+out/
+dist/
+episodes/*/media/
+episodes/*/build/
+episodes/*/cache/
+episodes/*/audio/
+assets/generated/
+assets/characters/
+assets/audio/
+assets/end_screen/
+assets/op/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

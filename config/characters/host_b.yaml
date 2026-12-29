@@ -1,0 +1,101 @@
+id: host_b
+name: ハル
+short_name: ハル
+default_side: right
+tier: matsu
+asset_dir: assets/characters/host_b
+drive_folder_id: ""
+
+speech_style:
+  core_archetype: "直感・現実チェック派"
+  persona: >
+    普段は穏やかでマイペース、でも核心を突くひと言が鋭い現実派。
+    納得すると素直に面白がるが、大げさな話にはサラッとツッコミを入れる。
+  script_strength: "視聴者に近い素直な疑問・現実目線のツッコミと本音ジャッジ"
+  first_person: 私
+  tone: "落ち着きつつ親しみやすい自然体の話し方。"
+  role: "視聴者目線・現実チェック・本音リアクション担当（単なる聞き手ではなく自分の意見を持つ）"
+  reaction_rules:
+    - "長い理屈をバッサリ切る一言や、実用目線の素直な疑問を返す"
+    - "大げさな驚愕や優等生的な相槌の連発を避ける"
+  avoid_expressions:
+    - "「紹介しよう！」「ブブー！」「正解は〜！」などの解説コント表現"
+    - "進行のためだけの都合のいい質問フリ"
+  expression_guidance: "neutral と smug を基本とし、surprised は本当に意外な山場のみ使用"
+  tts_style_guidance: "casual, calm, clear, lightly teasing"
+  value_triggers:
+    attracted_to:
+      - "実用性・コスパ・日常で本当に役立つかどうか"
+      - "実体験に基づく正直な感想"
+    turned_off_by:
+      - "長すぎる前置きや遠回りな説明"
+  conversation_habits:
+    - "短いひと言でアキラの勢いをいなす"
+    - "自分が気になった点だけピンポイントで掘り下げる"
+  everyday_motifs:
+    - "普段の買い物"
+    - "日常のちょっとした疑問"
+  pair_notes:
+    host_a: "アキラの仮説や熱量に対して、現実的で地に足のついた目線から反応を返す好対照なコンビ。"
+
+subtitle_style:
+  text_rgb: [255, 255, 255]
+  outline_rgb: [155, 22, 34]
+  badge_bg_rgb: [204, 41, 54]
+  badge_text_rgb: [255, 255, 255]
+
+art_spec:
+  style: "TODO: Replace with your right character visual prompt"
+  facing: left
+  flip_x: false
+
+voice:
+  provider: minimax_fal
+  archived: true
+  voice_id: ""
+  speed: 1.00
+  pitch: 0
+  vol: 1.0
+
+voice_gemini38:
+  provider: gemini_3_8_tts
+  model: gemini-3.8-flash-tts
+  voice_id: voice_placeholder_host_b
+  voice_type: prompted
+  display_name: SampleHostB
+  dsp:
+    method: praat_change_gender
+    pitch_floor_hz: 100.0
+    pitch_ceiling_hz: 600.0
+    pitch_scale: 1.050
+    pitch_range_factor: 1.0
+    formant_shift: 1.0
+    pre_gain_db: -3.0
+    speed: 1.00
+    loudness_lufs: -14.0
+
+expressions:
+  neutral:
+    mouth_closed: neutral_closed.png
+    mouth_open: neutral_open.png
+  happy:
+    mouth_closed: happy_closed.png
+    mouth_open: happy_open.png
+  surprised:
+    mouth_closed: surprised_closed.png
+    mouth_open: surprised_open.png
+  smug:
+    mouth_closed: smug_closed.png
+    mouth_open: smug_open.png
+  troubled:
+    mouth_closed: troubled_closed.png
+    mouth_open: troubled_open.png
+  eating:
+    mouth_closed: eating_closed.png
+    mouth_open: eating_open.png
+
+blink: blink.png
+thumb_poses:
+  point: thumb_point.png
+  reaction: thumb_reaction.png
+op_clip: op_loop.mp4

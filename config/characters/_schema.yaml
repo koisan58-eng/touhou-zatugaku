@@ -1,0 +1,99 @@
+# キャラクター定義ファイル 共通スキーマ（全キャスト共通・ランタイム準拠）
+# 新しいキャラクターを追加する際は、このファイルをコピーして
+# `config/characters/<char_id>.yaml` を作成する。
+
+id: "char_id"               # 小文字英数字ID（例: host_a, host_b）
+name: "表示名"              # 画面・クレジット・概要欄のフルネーム
+short_name: "短縮名"        # 字幕ネームバッジに表示する短い名前
+default_side: "left"        # "left" | "right"
+tier: "matsu"               # "take" (6表情x口2種=12枚) | "matsu" (take + blink.png 等)
+asset_dir: "assets/characters/<char_id>"
+drive_folder_id: ""
+
+speech_style:
+  core_archetype: "キャラの思考・掛け合いタイプ（例: 仮説検証派 / 現実チェック派）"
+  persona: "性格・距離感・会話の癖"
+  script_strength: "このキャラが台本で担う見どころ"
+  first_person: "私"
+  tone: "自然体でテンポの良い話し方（具体的な口調・語尾の特徴を記述）"
+  role: "解説コンビ内での立ち位置（司会固定にせず、興味や視点の違いを定義）"
+  reaction_rules:
+    - "大げさな驚愕やコント的ツッコミを避け、キャラらしい自然な反応を返す"
+  avoid_expressions:
+    - "「紹介しよう！」「ブブー！」「正解は〜！」などのクイズ司会・解説コント表現"
+    - "「で、次はどうなの？」など進行アシスト目的だけの都合のいい質問フリ"
+  expression_guidance: "neutral / smug を軸に、surprised は山場のみ使用"
+  tts_style_guidance: "natural, clear, conversational"
+  value_triggers:
+    attracted_to:
+      - "このキャラが思わず食いつく話題・価値観"
+    turned_off_by:
+      - "このキャラが退屈・ツッコミたくなる要素"
+  conversation_habits:
+    - "会話中の自然な癖"
+  everyday_motifs:
+    - "脱線・連想のきっかけに使いやすい日常モチーフ"
+  pair_notes:
+    partner_id: "相方との距離感・価値観のズレ・掛け合いの見どころ"
+
+subtitle_style:
+  text_rgb: [255, 255, 255]
+  outline_rgb: [155, 22, 34]
+  badge_bg_rgb: [204, 41, 54]
+  badge_text_rgb: [255, 255, 255]
+
+art_spec:
+  style: "立ち絵生成時の外見・服装・配色の固定プロンプト"
+  facing: "right"           # "right" (左配置) | "left" (右配置)
+  flip_x: false
+
+voice:
+  provider: "minimax_fal"
+  archived: true
+  voice_id: ""
+  speed: 1.0
+  pitch: 0
+  vol: 1.0
+
+voice_gemini38:
+  provider: "gemini_3_8_tts"
+  model: "gemini-3.8-flash-tts"
+  voice_id: "voice_placeholder_char_id"  # 確定後に実際の voice_id へ差し替え（確定後は削除・再作成禁止）
+  voice_type: "prompted"
+  display_name: "SampleVoice"
+  dsp:
+    method: "praat_change_gender"
+    pitch_floor_hz: 100.0
+    pitch_ceiling_hz: 600.0
+    pitch_scale: 1.00
+    pitch_range_factor: 1.0
+    formant_shift: 1.0
+    pre_gain_db: -3.0
+    speed: 1.00
+    loudness_lufs: -14.0
+
+expressions:
+  neutral:
+    mouth_closed: "neutral_closed.png"
+    mouth_open: "neutral_open.png"
+  happy:
+    mouth_closed: "happy_closed.png"
+    mouth_open: "happy_open.png"
+  surprised:
+    mouth_closed: "surprised_closed.png"
+    mouth_open: "surprised_open.png"
+  smug:
+    mouth_closed: "smug_closed.png"
+    mouth_open: "smug_open.png"
+  troubled:
+    mouth_closed: "troubled_closed.png"
+    mouth_open: "troubled_open.png"
+  eating:
+    mouth_closed: "eating_closed.png"
+    mouth_open: "eating_open.png"
+
+blink: "blink.png"
+thumb_poses:
+  point: "thumb_point.png"
+  reaction: "thumb_reaction.png"
+op_clip: "op_loop.mp4"
