@@ -1,0 +1,1348 @@
+{
+  "episode_id": "01_maillard_reaction",
+  "title": "なぜ、こんがり焼いたものは美味しいの？",
+  "subtitle": "メイラード反応と火が変えた人類の進化",
+  "provisional_channel": "東方雑学解説",
+  "cast": [
+    "marisa",
+    "reimu"
+  ],
+  "sections": [
+    {
+      "section_id": "intro",
+      "title": "身近な疑問｜なぜ焼き目で味が変わる？"
+    },
+    {
+      "section_id": "science",
+      "title": "科学の仕組み｜メイラード反応の正体"
+    },
+    {
+      "section_id": "evolution",
+      "title": "進化の理由｜火が支えた消化と脳"
+    },
+    {
+      "section_id": "tradeoff",
+      "title": "生存コスト｜きつね色と焦げの境界"
+    },
+    {
+      "section_id": "modern",
+      "title": "現代の食卓へ｜感覚に刻まれた歴史"
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "SHOT_01",
+      "section": "intro",
+      "title": "白い食パンとトーストの比較",
+      "subject": "焼く前の白い食パンと、こんがりきつね色に焼けたトーストが並ぶ光景",
+      "recommended_orientation": "16:9",
+      "shooting_tips": "左右に並べて焼き色の違いがひと目で分かる構図",
+      "priority": "must",
+      "fallback_mode": "ai_illustration",
+      "fallback_prompt": "Clean anime-style editorial illustration, 16:9, side-by-side comparison on a wooden table of a pale white slice of bread and a golden-brown toasted slice with subtle warm steam, crisp clean lighting, no text."
+    },
+    {
+      "shot_id": "SHOT_02",
+      "section": "intro",
+      "title": "茹でた鶏肉と焼いた鶏肉の比較",
+      "subject": "白っぽく茹で上がった鶏肉と、香ばしい焼き目の付いた鶏肉の比較",
+      "recommended_orientation": "16:9",
+      "shooting_tips": "皿の色を揃えて表面の色と質感の違いを見せる",
+      "priority": "nice_to_have",
+      "fallback_mode": "ai_illustration",
+      "fallback_prompt": "Clean anime-style food science illustration, 16:9, two simple ceramic plates showing pale boiled chicken on the left and golden-brown seared chicken on the right, bright kitchen lighting, no text."
+    },
+    {
+      "shot_id": "SHOT_03",
+      "section": "science",
+      "title": "メイラード反応の仕組み図解",
+      "subject": "還元糖とアミノ酸が加熱で結びつき、褐色色素と香気成分に変化する図解",
+      "recommended_orientation": "16:9",
+      "shooting_tips": "シンプルな分子アイコンと矢印で視覚化",
+      "priority": "must",
+      "fallback_mode": "ai_illustration",
+      "fallback_prompt": "Modern dark navy science infographic illustration, 16:9, simplified clean diagram showing sugar molecules and amino acid molecules combining under gentle heat flame icons to form golden-brown aroma clouds and pigment dots, left-center composition leaving top-right area uncluttered, no text."
+    },
+    {
+      "shot_id": "SHOT_04",
+      "section": "science",
+      "title": "水分と反応温度の比較図解",
+      "subject": "水分ありで100℃止まりの状態と、140〜165℃で反応が加速する温度帯の比較",
+      "recommended_orientation": "16:9",
+      "shooting_tips": "鍋の沸騰とフライパンの焼き目を温度計で対比",
+      "priority": "must",
+      "fallback_mode": "ai_illustration",
+      "fallback_prompt": "Clean editorial science diagram, 16:9, visual contrast between boiling water pot stuck at moderate blue temperature with steam bubbles versus dry skillet glowing warm amber-gold at higher roasting temperature with stylized thermometer bars, dark slate background, no text."
+    },
+    {
+      "shot_id": "SHOT_05",
+      "section": "science",
+      "title": "メイラード反応が生きる多様な食品",
+      "subject": "パン・焼き肉・焙煎コーヒー豆・味噌や醤油などの食品群",
+      "recommended_orientation": "16:9",
+      "shooting_tips": "色味の近い茶褐色系の食品をバランスよく配置",
+      "priority": "nice_to_have",
+      "fallback_mode": "ai_illustration",
+      "fallback_prompt": "Warm refined anime-style collage illustration, 16:9, neatly arranged toasted bread, grilled steak, roasted coffee beans, and traditional ceramic bowls of miso and soy sauce, warm amber lighting, no text."
+    },
+    {
+      "shot_id": "SHOT_06",
+      "section": "evolution",
+      "title": "栄養の証と加熱メリットの図解",
+      "subject": "糖とタンパク質の両方が揃う栄養シグナルと、加熱による消化効率向上・殺菌効果の図解",
+      "recommended_orientation": "16:9",
+      "shooting_tips": "左右2カラムの視覚比較で分かりやすく配置",
+      "priority": "must",
+      "fallback_mode": "ai_illustration",
+      "fallback_prompt": "Clean dark-navy science infographic illustration, 16:9, two balanced visual panels showing sugar and protein icons paired together as a dual-nutrient signal on the left, and cooked loosened food fibers with boosted energy absorption and reduced microbe icons on the right, minimalist style, no text."
+    },
+    {
+      "shot_id": "SHOT_07",
+      "section": "evolution",
+      "title": "調理仮説とエネルギー配分図解",
+      "subject": "火による事前消化で消化管コストを抑え、脳の大型化に回すトレードオフ図解",
+      "recommended_orientation": "16:9",
+      "shooting_tips": "天秤またはエネルギーの流れ矢印で表現",
+      "priority": "must",
+      "fallback_mode": "ai_illustration",
+      "fallback_prompt": "Sleek scientific infographic illustration on deep navy background, 16:9, silhouette of human evolutionary energy budget showing a small campfire icon reducing energy spent on jaw and digestive tract icons and redirecting warm golden glowing arrows upward toward a bright stylized brain icon, left-center balanced layout, no text."
+    },
+    {
+      "shot_id": "SHOT_08",
+      "section": "tradeoff",
+      "title": "生焼け・きつね色・真っ黒焦げの3段階比較",
+      "subject": "加熱度合いによる見た目・味・栄養・安全性のバランス比較",
+      "recommended_orientation": "16:9",
+      "shooting_tips": "3枚並べて中央のきつね色が際立つように配置",
+      "priority": "must",
+      "fallback_mode": "ai_illustration",
+      "fallback_prompt": "Clean editorial food illustration, 16:9, three slices of bread arranged left to right across a soft dark slate tabletop: pale under-toasted white slice, perfect glowing golden-brown toasted slice highlighted with subtle warm halo in the center, and heavily blackened charred slice on the right, no text."
+    },
+    {
+      "shot_id": "SHOT_09",
+      "section": "modern",
+      "title": "太古の焚き火と現代キッチンの対比",
+      "subject": "古代の焚き火での調理風景と、現代のトースターや街の明かりが重なるイメージ",
+      "recommended_orientation": "16:9",
+      "shooting_tips": "時代を超えた連続性を左右グラデーションで表現",
+      "priority": "nice_to_have",
+      "fallback_mode": "ai_illustration",
+      "fallback_prompt": "Atmospheric anime-style editorial illustration, 16:9, split-time visual blending smoothly from an ancient twilight campfire roasting food over warm embers on the left into a cozy modern kitchen counter with a glowing toaster and evening window lights on the right, warm golden palette, no text."
+    },
+    {
+      "shot_id": "SHOT_10",
+      "section": "modern",
+      "title": "縁側のトーストと温かいお茶",
+      "subject": "木製の縁側に置かれたきつね色のトーストと湯気の立つお茶",
+      "recommended_orientation": "16:9",
+      "shooting_tips": "穏やかな夕方の光で締めくくり感を出す",
+      "priority": "nice_to_have",
+      "fallback_mode": "ai_illustration",
+      "fallback_prompt": "Cozy serene anime background illustration, 16:9, traditional Japanese wooden veranda (engawa) overlooking a calm shrine garden in soft golden afternoon light, a plate with a golden-brown slice of toast and a steaming ceramic teacup placed neatly on a small low tray, no characters, no text."
+    }
+  ],
+  "lines": [
+    {
+      "line_id": "L001",
+      "speaker": "marisa",
+      "text": "お前、トーストってやけに焼き色にこだわるよな。",
+      "tts_style": "casual",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_01",
+      "section": "intro",
+      "pause_after_sec": 0.22
+    },
+    {
+      "line_id": "L002",
+      "speaker": "reimu",
+      "text": "当たり前でしょ。白いままじゃ、なんだか味気ないじゃない。",
+      "tts_style": "relaxed",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_01",
+      "section": "intro",
+      "pause_after_sec": 0.25
+    },
+    {
+      "line_id": "L003",
+      "speaker": "marisa",
+      "text": "焼いただけで香りまで別物になるからな。肉も焼きおにぎりもそうだ。",
+      "tts_style": "casual",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_01",
+      "section": "intro",
+      "pause_after_sec": 0.22
+    },
+    {
+      "line_id": "L004",
+      "speaker": "reimu",
+      "text": "そうそう、あのきつね色の香ばしさ。",
+      "tts_text": "そうそう、あのきつね色のこうばしさ。",
+      "tts_style": "relaxed",
+      "expression": "eating",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_01",
+      "section": "intro",
+      "pause_after_sec": 0.13
+    },
+    {
+      "line_id": "L005",
+      "speaker": "marisa",
+      "text": "でも不思議だろ？",
+      "tts_style": "matter-of-fact",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_01",
+      "section": "intro",
+      "pause_after_sec": 0.12
+    },
+    {
+      "line_id": "L006",
+      "speaker": "reimu",
+      "text": "……ん？ 何が？",
+      "tts_style": "dry",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_01",
+      "section": "intro",
+      "pause_after_sec": 0.14
+    },
+    {
+      "line_id": "L007",
+      "speaker": "marisa",
+      "text": "元の食材にない匂いが、火を通しただけで急に湧いてくるんだぜ。",
+      "tts_style": "lightly teasing",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_01",
+      "section": "intro",
+      "pause_after_sec": 0.26
+    },
+    {
+      "line_id": "L008",
+      "speaker": "reimu",
+      "text": "どうせ表面が少し焦げて、カリッとしただけでしょ？",
+      "tts_text": "どうせ表面が少しこげて、カリッとしただけでしょ？",
+      "tts_style": "dry",
+      "expression": "neutral",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_02",
+      "section": "intro",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L009",
+      "speaker": "marisa",
+      "text": "それが違うんだ。ただの焦げじゃなくて、食材の中で新しい物質が生まれてる。",
+      "tts_text": "それが違うんだ。ただのこげじゃなくて、食材の中で新しい物質が生まれてる。",
+      "tts_style": "matter-of-fact",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_02",
+      "section": "intro",
+      "pause_after_sec": 0.25
+    },
+    {
+      "line_id": "L010",
+      "speaker": "reimu",
+      "text": "新しい物質って、大げさな。火で炙っただけなのに。",
+      "tts_text": "新しい物質って、大げさな。火であぶっただけなのに。",
+      "tts_style": "dry",
+      "expression": "troubled",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_02",
+      "section": "intro",
+      "pause_after_sec": 0.22
+    },
+    {
+      "line_id": "L011",
+      "speaker": "marisa",
+      "text": "しかも、私たちがそれを『美味しい』と感じるのには、大昔の進化の歴史まで絡んでるらしいぞ。",
+      "tts_style": "casual",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_02",
+      "section": "intro",
+      "pause_after_sec": 0.25
+    },
+    {
+      "line_id": "L012",
+      "speaker": "reimu",
+      "text": "トースト1枚に進化？",
+      "tts_text": "トーストいちまいに進化？",
+      "tts_style": "curious",
+      "expression": "surprised",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_02",
+      "section": "intro",
+      "pause_after_sec": 0.13
+    },
+    {
+      "line_id": "L013",
+      "speaker": "marisa",
+      "text": "ああ、人類の体の仕組みレベルの話だ。",
+      "tts_style": "matter-of-fact",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_02",
+      "section": "intro",
+      "pause_after_sec": 0.15
+    },
+    {
+      "line_id": "L014",
+      "speaker": "reimu",
+      "text": "ふうん。じゃあその『ただの焦げじゃない』中身から聞かせてもらおうかしら。",
+      "tts_text": "ふうん。じゃあその『ただのこげじゃない』中身から聞かせてもらおうかしら。",
+      "tts_style": "relaxed",
+      "expression": "neutral",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_02",
+      "section": "intro",
+      "pause_after_sec": 0.32
+    },
+    {
+      "line_id": "L015",
+      "speaker": "marisa",
+      "text": "焼き目と香ばしさの正体は、食品科学で『メイラード反応』と呼ばれる化学反応だ。",
+      "tts_text": "焼き目とこうばしさの正体は、食品科学で『メイラード反応』と呼ばれる化学反応だ。",
+      "tts_style": "matter-of-fact",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_03",
+      "section": "science",
+      "info_card": {
+        "title": "メイラード反応とは",
+        "bullets": [
+          "還元糖＋アミノ酸が加熱で反応",
+          "褐色色素（メラノイジン）を生成",
+          "食材ごとに数百種の香気成分が変化"
+        ]
+      },
+      "se": "chapter",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L016",
+      "speaker": "reimu",
+      "text": "聞いたことくらいはあるわね。肉とかパンを焼くときのやつでしょ？",
+      "tts_style": "casual",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_03",
+      "section": "science",
+      "pause_after_sec": 0.22
+    },
+    {
+      "line_id": "L017",
+      "speaker": "marisa",
+      "text": "そうだ。食材の『糖』と、タンパク質のもとになる『アミノ酸』が熱で結びついて起きる。",
+      "tts_style": "matter-of-fact",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_03",
+      "section": "science",
+      "pause_after_sec": 0.25
+    },
+    {
+      "line_id": "L018",
+      "speaker": "reimu",
+      "text": "へえ、2つが揃わないと起きないのね。砂糖だけ焦がすのとは違うの？",
+      "tts_text": "へえ、ふたつが揃わないと起きないのね。砂糖だけこがすのとは違うの？",
+      "tts_style": "curious",
+      "expression": "neutral",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_03",
+      "section": "science",
+      "pause_after_sec": 0.22
+    },
+    {
+      "line_id": "L019",
+      "speaker": "marisa",
+      "text": "いいところに気づいたな。糖だけが熱で変わるのは『カラメル化』で、別の反応なんだ。",
+      "tts_style": "casual",
+      "expression": "happy",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_03",
+      "section": "science",
+      "info_card": {
+        "title": "カラメル化との違い",
+        "bullets": [
+          "メイラード反応：糖＋アミノ酸",
+          "カラメル化：糖のみの熱分解(約160℃〜)",
+          "アミノ酸の種類で香りの幅が大きく変化"
+        ]
+      },
+      "pause_after_sec": 0.25
+    },
+    {
+      "line_id": "L020",
+      "speaker": "reimu",
+      "text": "プリンの苦いやつね。私、焼き目ならなんでも同じだと思ってたわ。",
+      "tts_style": "relaxed",
+      "expression": "smug",
+      "listener_expression": "happy",
+      "shot_id": "SHOT_03",
+      "section": "science",
+      "pause_after_sec": 0.22
+    },
+    {
+      "line_id": "L021",
+      "speaker": "marisa",
+      "text": "メイラード反応が面白いのは、ただ熱くすればいいわけじゃない点だな。",
+      "tts_style": "matter-of-fact",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_04",
+      "section": "science",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L022",
+      "speaker": "reimu",
+      "text": "どういうこと？ 鍋で煮ても熱いじゃない。",
+      "tts_style": "curious",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_04",
+      "section": "science",
+      "pause_after_sec": 0.13
+    },
+    {
+      "line_id": "L023",
+      "speaker": "marisa",
+      "text": "茹でた肉って、きつね色になるか？",
+      "tts_style": "lightly teasing",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_04",
+      "section": "science",
+      "pause_after_sec": 0.13
+    },
+    {
+      "line_id": "L024",
+      "speaker": "reimu",
+      "text": "……ならないわね。白っぽいまま。",
+      "tts_style": "dry",
+      "expression": "troubled",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_04",
+      "section": "science",
+      "pause_after_sec": 0.14
+    },
+    {
+      "line_id": "L025",
+      "speaker": "marisa",
+      "text": "水が残っていると、表面の温度がだいたい100℃で止まっちまうからなんだ。",
+      "tts_text": "水が残っていると、表面の温度がだいたいひゃくどで止まっちまうからなんだ。",
+      "tts_style": "matter-of-fact",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_04",
+      "section": "science",
+      "info_card": {
+        "title": "反応が進む温度と条件",
+        "bullets": [
+          "約100℃以下：水分があり進みにくい",
+          "約140〜165℃：香ばしい香りが急増",
+          "※味噌・醤油は低温で長期間かけ進行"
+        ]
+      },
+      "pause_after_sec": 0.25
+    },
+    {
+      "line_id": "L026",
+      "speaker": "reimu",
+      "text": "水が蒸発するまで、それ以上熱くならないのね。確かに鍋は100℃止まりだわ。",
+      "tts_text": "水が蒸発するまで、それ以上熱くならないのね。確かに鍋はひゃくど止まりだわ。",
+      "tts_style": "relaxed",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_04",
+      "section": "science",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L027",
+      "speaker": "marisa",
+      "text": "表面の水が飛んで140〜165℃くらいになると、反応が一気に加速して香ばしい分子が弾け出す。",
+      "tts_text": "表面の水が飛んでひゃくよんじゅうからひゃくろくじゅうごどくらいになると、反応が一気に加速してこうばしい分子が弾け出す。",
+      "tts_style": "casual",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_04",
+      "section": "science",
+      "pause_after_sec": 0.26
+    },
+    {
+      "line_id": "L028",
+      "speaker": "reimu",
+      "text": "肉を焼く前に水気を拭けってよく聞くけど、あれって理屈が通ってたのね。",
+      "tts_text": "肉を焼く前にみずけを拭けってよく聞くけど、あれって理屈が通ってたのね。",
+      "tts_style": "relaxed",
+      "expression": "happy",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_04",
+      "section": "science",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L029",
+      "speaker": "marisa",
+      "text": "しかも食材ごとに糖とアミノ酸の組み合わせが違うから、生まれる香り分子は何百種類もあるんだと。",
+      "tts_style": "casual",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_05",
+      "section": "science",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L030",
+      "speaker": "reimu",
+      "text": "パンの匂いと焼き肉の匂いとコーヒーの匂い、全部おんなじ仕組みなの？",
+      "tts_style": "curious",
+      "expression": "neutral",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_05",
+      "section": "science",
+      "pause_after_sec": 0.22
+    },
+    {
+      "line_id": "L031",
+      "speaker": "marisa",
+      "text": "ああ。しかも実は、味噌や醤油の色と香りも、常温で時間をかけて進んだメイラード反応だ。",
+      "tts_style": "matter-of-fact",
+      "expression": "happy",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_05",
+      "section": "science",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L032",
+      "speaker": "reimu",
+      "text": "焼いてなくても起きるの？ うちの神社の台所、思ったより化学実験場だったのね。",
+      "tts_style": "dry",
+      "expression": "surprised",
+      "listener_expression": "happy",
+      "shot_id": "SHOT_05",
+      "section": "science",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L033",
+      "speaker": "marisa",
+      "text": "ナッツっぽい香りのピラジン類とか甘いフラノン類とか、調べ始めたらリストが止まらなくてな。",
+      "tts_style": "casual",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_05",
+      "section": "science",
+      "pause_after_sec": 0.22
+    },
+    {
+      "line_id": "L034",
+      "speaker": "reimu",
+      "text": "そんな細かい名前までメモったの？",
+      "tts_style": "lightly teasing",
+      "expression": "smug",
+      "listener_expression": "troubled",
+      "shot_id": "SHOT_05",
+      "section": "science",
+      "pause_after_sec": 0.13
+    },
+    {
+      "line_id": "L035",
+      "speaker": "marisa",
+      "text": "べ、別に面白かっただけだ。",
+      "tts_style": "dry",
+      "expression": "troubled",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_05",
+      "section": "science",
+      "pause_after_sec": 0.13
+    },
+    {
+      "line_id": "L036",
+      "speaker": "reimu",
+      "text": "あんたの魔法書と一緒じゃない。要は糖とアミノ酸と熱で香りの大合唱が起きるってことね。",
+      "tts_style": "lightly teasing",
+      "expression": "smug",
+      "listener_expression": "troubled",
+      "shot_id": "SHOT_05",
+      "section": "science",
+      "pause_after_sec": 0.25
+    },
+    {
+      "line_id": "L037",
+      "speaker": "marisa",
+      "text": "まとめ方が雑だけど、本質はだいたい合ってるな。",
+      "tts_style": "casual",
+      "expression": "happy",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_05",
+      "section": "science",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L038",
+      "speaker": "reimu",
+      "text": "仕組みは分かったわ。でもね、化学反応が起きたとして、なんで人間はそれを『美味しい』と感じるの？",
+      "tts_style": "thoughtful",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_05",
+      "section": "science",
+      "pause_after_sec": 0.32
+    },
+    {
+      "line_id": "L039",
+      "speaker": "marisa",
+      "text": "そこが一番面白いところだ。香りそのものに栄養があるわけじゃないのにな。",
+      "tts_style": "matter-of-fact",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_06",
+      "section": "evolution",
+      "se": "chapter",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L040",
+      "speaker": "reimu",
+      "text": "そうよ。ただの匂いの分子でしょ？ なんで脳がごちそうだと判断するのかしら。",
+      "tts_style": "curious",
+      "expression": "neutral",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_06",
+      "section": "evolution",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L041",
+      "speaker": "marisa",
+      "text": "理由は大きく2つある。まず1つ目は、さっきの反応の『材料』そのものだ。",
+      "tts_text": "理由は大きくふたつある。まずひとつめは、さっきの反応の『材料』そのものだ。",
+      "tts_style": "matter-of-fact",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_06",
+      "section": "evolution",
+      "pause_after_sec": 0.22
+    },
+    {
+      "line_id": "L042",
+      "speaker": "reimu",
+      "text": "材料って……糖とアミノ酸？",
+      "tts_style": "curious",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_06",
+      "section": "evolution",
+      "pause_after_sec": 0.13
+    },
+    {
+      "line_id": "L043",
+      "speaker": "marisa",
+      "text": "アミノ酸はタンパク質のもとだ。",
+      "tts_style": "matter-of-fact",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_06",
+      "section": "evolution",
+      "pause_after_sec": 0.13
+    },
+    {
+      "line_id": "L044",
+      "speaker": "reimu",
+      "text": "じゃあ両方入ってる証？",
+      "tts_text": "じゃあ両方入ってるあかし？",
+      "tts_style": "curious",
+      "expression": "happy",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_06",
+      "section": "evolution",
+      "pause_after_sec": 0.15
+    },
+    {
+      "line_id": "L045",
+      "speaker": "marisa",
+      "text": "そうだ。生き残るのに欠かせないエネルギー源の糖と、体を作るタンパク質が揃ってる証明になる。",
+      "tts_style": "matter-of-fact",
+      "expression": "smug",
+      "listener_expression": "happy",
+      "shot_id": "SHOT_06",
+      "section": "evolution",
+      "info_card": {
+        "title": "香ばしさが示す栄養の証",
+        "bullets": [
+          "糖：すぐ使える大事なエネルギー源",
+          "タンパク質：体を作るアミノ酸の供給源",
+          "両方が揃わないと起きない反応"
+        ]
+      },
+      "pause_after_sec": 0.25
+    },
+    {
+      "line_id": "L046",
+      "speaker": "reimu",
+      "text": "ふうん、食べる前から鼻だけで『大事な栄養が両方ある』って見抜けるわけね。",
+      "tts_style": "relaxed",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_06",
+      "section": "evolution",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L047",
+      "speaker": "marisa",
+      "text": "そして2つ目が、人類の祖先が『火を使って食べる』ようになった歴史だな。",
+      "tts_text": "そしてふたつめが、人類の祖先が『火を使って食べる』ようになった歴史だな。",
+      "tts_style": "matter-of-fact",
+      "expression": "neutral",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_06",
+      "section": "evolution",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L048",
+      "speaker": "reimu",
+      "text": "火で焼くと何か得があるの？ 温かいし、お腹を壊しにくいくらい？",
+      "tts_style": "casual",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_06",
+      "section": "evolution",
+      "pause_after_sec": 0.22
+    },
+    {
+      "line_id": "L049",
+      "speaker": "marisa",
+      "text": "まず確実な事実として、加熱するとデンプンやタンパク質がほぐれて、体で消化・吸収しやすくなる。",
+      "tts_style": "matter-of-fact",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_06",
+      "section": "evolution",
+      "info_card": {
+        "title": "加熱調理のメリット（定説）",
+        "bullets": [
+          "デンプン糊化・タンパク質変性で消化UP",
+          "噛む時間と消化エネルギーを節約",
+          "病原菌・寄生虫リスクの低減にも寄与"
+        ]
+      },
+      "pause_after_sec": 0.25
+    },
+    {
+      "line_id": "L050",
+      "speaker": "reimu",
+      "text": "確かに生のお米や生肉をそのまま噛み続けるのは、アゴが疲れそうね。",
+      "tts_style": "relaxed",
+      "expression": "neutral",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_06",
+      "section": "evolution",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L051",
+      "speaker": "marisa",
+      "text": "そのうえ、病原菌や寄生虫の多くも熱で減らせる。同じ食材でも、得られる実入りと安全性が跳ね上がるんだ。",
+      "tts_text": "そのうえ、病原菌や寄生虫の多くも熱で減らせる。同じ食材でも、得られるみいりと安全性が跳ね上がるんだ。",
+      "tts_style": "matter-of-fact",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_06",
+      "section": "evolution",
+      "pause_after_sec": 0.25
+    },
+    {
+      "line_id": "L052",
+      "speaker": "reimu",
+      "text": "消化しやすくてお腹も壊しにくいなら、火を通した食べ物を好む方が生き残りやすそうだわ。",
+      "tts_text": "消化しやすくておなかも壊しにくいなら、火を通した食べ物を好むほうが生き残りやすそうだわ。",
+      "tts_style": "thoughtful",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_06",
+      "section": "evolution",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L053",
+      "speaker": "marisa",
+      "text": "さらに進化生物学には、リチャード・ランガムらが提唱した『調理仮説』という有名な見方がある。",
+      "tts_style": "matter-of-fact",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_07",
+      "section": "evolution",
+      "info_card": {
+        "title": "調理仮説（進化生物学の有力仮説）",
+        "bullets": [
+          "提唱：R.ランガムら（火による事前消化）",
+          "消化管コスト減→脳大型化のトレードオフ",
+          "※火の開始時期と脳進化の関係は議論中"
+        ]
+      },
+      "pause_after_sec": 0.26
+    },
+    {
+      "line_id": "L054",
+      "speaker": "reimu",
+      "text": "調理が人間の体まで変えたって話？ ちょっと大きく出たわね。",
+      "tts_style": "dry",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_07",
+      "section": "evolution",
+      "pause_after_sec": 0.22
+    },
+    {
+      "line_id": "L055",
+      "speaker": "marisa",
+      "text": "体の外で火に下ごしらえを任せれば、噛む時間も、消化管を動かすエネルギーもごっそり節約できるだろ。",
+      "tts_text": "体の外で火に下ごしらえを任せれば、噛む時間も、しょうかかんを動かすエネルギーもごっそり節約できるだろ。",
+      "tts_style": "matter-of-fact",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_07",
+      "section": "evolution",
+      "pause_after_sec": 0.25
+    },
+    {
+      "line_id": "L056",
+      "speaker": "reimu",
+      "text": "ちょっと待って。それ最高じゃない。",
+      "tts_style": "casual",
+      "expression": "happy",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_07",
+      "section": "evolution",
+      "pause_after_sec": 0.13
+    },
+    {
+      "line_id": "L057",
+      "speaker": "marisa",
+      "text": "何がだ？",
+      "tts_style": "deadpan",
+      "expression": "neutral",
+      "listener_expression": "happy",
+      "shot_id": "SHOT_07",
+      "section": "evolution",
+      "pause_after_sec": 0.11
+    },
+    {
+      "line_id": "L058",
+      "speaker": "reimu",
+      "text": "面倒な消化を火に丸投げしたんでしょ？",
+      "tts_style": "lightly teasing",
+      "expression": "smug",
+      "listener_expression": "troubled",
+      "shot_id": "SHOT_07",
+      "section": "evolution",
+      "pause_after_sec": 0.13
+    },
+    {
+      "line_id": "L059",
+      "speaker": "marisa",
+      "text": "まあ、体の外で事前消化だな。",
+      "tts_style": "dry",
+      "expression": "troubled",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_07",
+      "section": "evolution",
+      "pause_after_sec": 0.14
+    },
+    {
+      "line_id": "L060",
+      "speaker": "reimu",
+      "text": "つまり、省エネ志向が進化で勝ったってことね。私向きじゃない。",
+      "tts_style": "relaxed",
+      "expression": "smug",
+      "listener_expression": "troubled",
+      "shot_id": "SHOT_07",
+      "section": "evolution",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L061",
+      "speaker": "marisa",
+      "text": "博麗神社のサボり癖と一緒にするなよ。浮いたエネルギーの行き先がポイントなんだ。",
+      "tts_text": "はくれいじんじゃのサボり癖と一緒にするなよ。浮いたエネルギーの行き先がポイントなんだ。",
+      "tts_style": "lightly teasing",
+      "expression": "troubled",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_07",
+      "section": "evolution",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L062",
+      "speaker": "reimu",
+      "text": "行き先って……まさか、頭？",
+      "tts_style": "curious",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_07",
+      "section": "evolution",
+      "pause_after_sec": 0.16
+    },
+    {
+      "line_id": "L063",
+      "speaker": "marisa",
+      "text": "そう。脳はとんでもない大食らいの臓器だ。消化管を小さく抑えた分を、脳の大型化に回せたと考えられている。",
+      "tts_text": "そう。脳はとんでもないおおぐらいの臓器だ。しょうかかんを小さく抑えた分を、脳のおおがたかに回せたと考えられている。",
+      "tts_style": "matter-of-fact",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_07",
+      "section": "evolution",
+      "pause_after_sec": 0.26
+    },
+    {
+      "line_id": "L064",
+      "speaker": "reimu",
+      "text": "消化の手間を減らして、考える力へ投資したのね。なんだか妙に筋が通ってるわ。",
+      "tts_style": "thoughtful",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_07",
+      "section": "evolution",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L065",
+      "speaker": "marisa",
+      "text": "もっとも、火の開始時期と脳の進化が完全に重なるかは今も議論中だ。ただ、調理が有利だったのは確かだな。",
+      "tts_style": "matter-of-fact",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_07",
+      "section": "evolution",
+      "pause_after_sec": 0.26
+    },
+    {
+      "line_id": "L066",
+      "speaker": "reimu",
+      "text": "つまりあの香りは、『糖とタンパク質が揃ってて、消化もよくて安全』っていう合格サインだったわけね。",
+      "tts_style": "relaxed",
+      "expression": "smug",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_07",
+      "section": "evolution",
+      "pause_after_sec": 0.22
+    },
+    {
+      "line_id": "L067",
+      "speaker": "marisa",
+      "text": "ああ。栄養の証と、火が通った証がセットだから、脳が一発で反応するんだろうな。",
+      "tts_text": "ああ。栄養のあかしと、火が通ったあかしがセットだから、脳が一発で反応するんだろうな。",
+      "tts_style": "relaxed",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_07",
+      "section": "evolution",
+      "pause_after_sec": 0.3
+    },
+    {
+      "line_id": "L068",
+      "speaker": "reimu",
+      "text": "じゃあ強火でしっかり濃いめに焼いた方が、時短だし香りも殺菌も万全じゃない？",
+      "tts_text": "じゃあ強火でしっかり濃いめに焼いた方が、時短だし香りもさっきんも万全じゃない？",
+      "tts_style": "lightly teasing",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_08",
+      "section": "tradeoff",
+      "se": "chapter",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L069",
+      "speaker": "marisa",
+      "text": "勢いよく火力を上げると、あっという間に焦げるぞ。",
+      "tts_text": "勢いよく火力を上げると、あっという間にこげるぞ。",
+      "tts_style": "dry",
+      "expression": "troubled",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_08",
+      "section": "tradeoff",
+      "pause_after_sec": 0.2
+    },
+    {
+      "line_id": "L070",
+      "speaker": "reimu",
+      "text": "ちょっとくらい焦げても香ばしくない？",
+      "tts_text": "ちょっとくらいこげてもこうばしくない？",
+      "tts_style": "casual",
+      "expression": "neutral",
+      "listener_expression": "troubled",
+      "shot_id": "SHOT_08",
+      "section": "tradeoff",
+      "pause_after_sec": 0.13
+    },
+    {
+      "line_id": "L071",
+      "speaker": "marisa",
+      "text": "苦いのは嫌だろ？",
+      "tts_style": "deadpan",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_08",
+      "section": "tradeoff",
+      "pause_after_sec": 0.12
+    },
+    {
+      "line_id": "L072",
+      "speaker": "reimu",
+      "text": "真っ黒は無理だけどさ。",
+      "tts_style": "dry",
+      "expression": "troubled",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_08",
+      "section": "tradeoff",
+      "pause_after_sec": 0.13
+    },
+    {
+      "line_id": "L073",
+      "speaker": "marisa",
+      "text": "その『苦くて嫌』も体のブレーキなんだ。",
+      "tts_style": "matter-of-fact",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_08",
+      "section": "tradeoff",
+      "pause_after_sec": 0.14
+    },
+    {
+      "line_id": "L074",
+      "speaker": "reimu",
+      "text": "ブレーキ？ 焼きすぎると何か損するの？",
+      "tts_style": "curious",
+      "expression": "neutral",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_08",
+      "section": "tradeoff",
+      "pause_after_sec": 0.2
+    },
+    {
+      "line_id": "L075",
+      "speaker": "marisa",
+      "text": "170〜200℃を超えて焦げすぎると、苦味が増えるだけじゃなく、必須アミノ酸のリジンなども失われやすい。",
+      "tts_text": "ひゃくななじゅうからにひゃくどを超えてこげすぎると、苦味が増えるだけじゃなく、ひっすあみのさんのリジンなども失われやすい。",
+      "tts_style": "matter-of-fact",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_08",
+      "section": "tradeoff",
+      "info_card": {
+        "title": "こんがり vs 焦げの境界",
+        "bullets": [
+          "きつね色：香り・消化・安全の好バランス",
+          "過度な焦げ：苦味増・リジン等の栄養損失",
+          "120℃以上低水分：アクリルアミド生成"
+        ]
+      },
+      "pause_after_sec": 0.26
+    },
+    {
+      "line_id": "L076",
+      "speaker": "reimu",
+      "text": "せっかくの栄養が減っちゃうのね。それじゃ本末転倒じゃない。",
+      "tts_text": "せっかくの栄養が減っちゃうのね。それじゃほんまつてんとうじゃない。",
+      "tts_style": "dry",
+      "expression": "troubled",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_08",
+      "section": "tradeoff",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L077",
+      "speaker": "marisa",
+      "text": "さらに120℃以上の高温で水気が少ないと、食材によってはアクリルアミドなどの副産物もできやすくなる。",
+      "tts_text": "さらにひゃくにじゅうど以上の高温でみずけが少ないと、食材によってはアクリルアミドなどのふくさんぶつもできやすくなる。",
+      "tts_style": "matter-of-fact",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_08",
+      "section": "tradeoff",
+      "pause_after_sec": 0.26
+    },
+    {
+      "line_id": "L078",
+      "speaker": "reimu",
+      "text": "つまり、焼けば焼くほど得なわけじゃなくて、裏側にちゃんとコストとリスクがあるのね。",
+      "tts_style": "thoughtful",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_08",
+      "section": "tradeoff",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L079",
+      "speaker": "marisa",
+      "text": "そういうことだ。生焼けだと消化コストも食中毒リスクも高く、真っ黒焦げだと苦くて体に負担がかかりやすい。",
+      "tts_text": "そういうことだ。なまやけだと消化コストもしょくちゅうどくリスクも高く、真っ黒こげだと苦くて体に負担がかかりやすい。",
+      "tts_style": "matter-of-fact",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_08",
+      "section": "tradeoff",
+      "pause_after_sec": 0.26
+    },
+    {
+      "line_id": "L080",
+      "speaker": "reimu",
+      "text": "だから白でも黒でもなく、ちょうど真ん中の『きつね色』を一番美味しそうに感じるのね。",
+      "tts_style": "relaxed",
+      "expression": "happy",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_08",
+      "section": "tradeoff",
+      "pause_after_sec": 0.25
+    },
+    {
+      "line_id": "L081",
+      "speaker": "marisa",
+      "text": "栄養と安全のいいとこ取りをする、絶妙なスイートスポットってわけだぜ。",
+      "tts_style": "casual",
+      "expression": "smug",
+      "listener_expression": "happy",
+      "shot_id": "SHOT_08",
+      "section": "tradeoff",
+      "pause_after_sec": 0.25
+    },
+    {
+      "line_id": "L082",
+      "speaker": "reimu",
+      "text": "とはいえ焼き目を全部怖がるのも極端よね。焦がしすぎず、いろんな食材をバランスよく食べるのが基本かしら。",
+      "tts_text": "とはいえ焼き目を全部怖がるのも極端よね。こがしすぎず、いろんな食材をバランスよく食べるのが基本かしら。",
+      "tts_style": "relaxed",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_08",
+      "section": "tradeoff",
+      "info_card": {
+        "title": "日常のコツと補足",
+        "bullets": [
+          "焦がしすぎず“きつね色”を目安に",
+          "多様な食材をバランスよく食べるのが基本",
+          "※一般的な食品科学・教養解説です"
+        ]
+      },
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L083",
+      "speaker": "marisa",
+      "text": "ああ、農林水産省の案内でも同じ考え方だ。これは一般的な教養解説だから、体調や食事の悩みは専門家へな。",
+      "tts_text": "ああ、のうりんすいさんしょうの案内でも同じ考え方だ。これは一般的な教養解説だから、体調や食事の悩みは専門家へな。",
+      "tts_style": "matter-of-fact",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_08",
+      "section": "tradeoff",
+      "pause_after_sec": 0.3
+    },
+    {
+      "line_id": "L084",
+      "speaker": "reimu",
+      "text": "なんだか今朝のトーストが、急に壮大な食べ物に見えてきたわね。",
+      "tts_style": "relaxed",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_09",
+      "section": "modern",
+      "se": "chapter",
+      "pause_after_sec": 0.25
+    },
+    {
+      "line_id": "L085",
+      "speaker": "marisa",
+      "text": "大昔の焚き火の前で反応していたセンサーが、そのまま現代のトースターやフライパンの前で鳴ってるわけだ。",
+      "tts_style": "casual",
+      "expression": "happy",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_09",
+      "section": "modern",
+      "pause_after_sec": 0.25
+    },
+    {
+      "line_id": "L086",
+      "speaker": "reimu",
+      "text": "ただ現代だと、香ばしい揚げ物やお菓子がコンビニで簡単に手に入りすぎるのが困りものね。",
+      "tts_text": "ただ現代だと、こうばしい揚げ物やお菓子がコンビニで簡単に手に入りすぎるのが困りものね。",
+      "tts_style": "dry",
+      "expression": "smug",
+      "listener_expression": "happy",
+      "shot_id": "SHOT_09",
+      "section": "modern",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L087",
+      "speaker": "marisa",
+      "text": "大昔は貴重だった『香ばしくて高エネルギーなごちそう』に、つい手が伸びちまうのも無理はないな。",
+      "tts_text": "大昔は貴重だった『こうばしくて高エネルギーなごちそう』に、つい手が伸びちまうのも無理はないな。",
+      "tts_style": "casual",
+      "expression": "smug",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_09",
+      "section": "modern",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L088",
+      "speaker": "reimu",
+      "text": "体の仕組みは昔のまま。",
+      "tts_style": "matter-of-fact",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_09",
+      "section": "modern",
+      "pause_after_sec": 0.13
+    },
+    {
+      "line_id": "L089",
+      "speaker": "marisa",
+      "text": "環境だけが先に変わった。",
+      "tts_style": "matter-of-fact",
+      "expression": "neutral",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_09",
+      "section": "modern",
+      "pause_after_sec": 0.13
+    },
+    {
+      "line_id": "L090",
+      "speaker": "reimu",
+      "text": "そりゃ食べすぎるわけだわ。",
+      "tts_style": "dry",
+      "expression": "troubled",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_09",
+      "section": "modern",
+      "pause_after_sec": 0.13
+    },
+    {
+      "line_id": "L091",
+      "speaker": "marisa",
+      "text": "そこはちゃんと自制しろよ。",
+      "tts_style": "lightly teasing",
+      "expression": "smug",
+      "listener_expression": "troubled",
+      "shot_id": "SHOT_09",
+      "section": "modern",
+      "pause_after_sec": 0.22
+    },
+    {
+      "line_id": "L092",
+      "speaker": "reimu",
+      "text": "私たちが何気なく『美味しい』と思う感覚も、生き残ってきた歴史の積み重ねなのね。",
+      "tts_style": "thoughtful",
+      "expression": "happy",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_09",
+      "section": "modern",
+      "pause_after_sec": 0.28
+    },
+    {
+      "line_id": "L093",
+      "speaker": "marisa",
+      "text": "そう。この世界は、地球と生き物たちが紡いだ歴史の結果でできてるってことだな。",
+      "tts_style": "matter-of-fact",
+      "expression": "smug",
+      "listener_expression": "happy",
+      "shot_id": "SHOT_09",
+      "section": "modern",
+      "info_card": {
+        "title": "まとめ：香ばしさの正体",
+        "bullets": [
+          "仕組み：糖とアミノ酸のメイラード反応",
+          "進化：糖＋タンパク質・消化・安全の合図",
+          "日常の美味しさは生き物の歴史の結果"
+        ]
+      },
+      "pause_after_sec": 0.32
+    },
+    {
+      "line_id": "L094",
+      "speaker": "reimu",
+      "text": "よし、理屈も分かったことだし、さっそくおやつにトーストを焼きましょうか。",
+      "tts_style": "relaxed",
+      "expression": "smug",
+      "listener_expression": "neutral",
+      "shot_id": "SHOT_10",
+      "section": "modern",
+      "pause_after_sec": 0.22
+    },
+    {
+      "line_id": "L095",
+      "speaker": "marisa",
+      "text": "いいな。きつね色を外さないように、火加減は私が見張ってやるよ。",
+      "tts_style": "casual",
+      "expression": "happy",
+      "listener_expression": "smug",
+      "shot_id": "SHOT_10",
+      "section": "modern",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L096",
+      "speaker": "reimu",
+      "text": "任せたわ。お茶なら入れてあげるから。それじゃあ、また次の解説でね。",
+      "tts_style": "relaxed",
+      "expression": "happy",
+      "listener_expression": "happy",
+      "shot_id": "SHOT_10",
+      "section": "modern",
+      "pause_after_sec": 0.24
+    },
+    {
+      "line_id": "L097",
+      "speaker": "marisa",
+      "text": "それでは、また次の雑学解説で会おう！",
+      "tts_style": "casual",
+      "expression": "happy",
+      "listener_expression": "happy",
+      "shot_id": "SHOT_10",
+      "section": "modern",
+      "pause_after_sec": 0.35
+    }
+  ],
+  "sources": [
+    "Louis-Camille Maillard (1912) / Encyclopaedia Britannica「Maillard reaction」",
+    "農林水産省「食品中のアクリルアミドができる仕組み」「家庭でできる低減対策」",
+    "内閣府 食品安全委員会「加熱時に生じるアクリルアミドの食品健康影響評価」",
+    "Richard Wrangham (2009)『Catching Fire: How Cooking Made Us Human』（調理仮説）"
+  ],
+  "bgm_credits": [],
+  "thumbnail": {
+    "preset": "basic_split",
+    "tag": "進化×科学雑学",
+    "headline_top": "なぜ焼き目は",
+    "headline_main": "こんなに美味い?",
+    "subcopy": "火と進化が作った香りの秘密",
+    "bg_shot_id": "SHOT_01",
+    "character_mode": "dual"
+  },
+  "tags": [
+    "メイラード反応",
+    "食文化",
+    "なぜ美味しい",
+    "調理の科学",
+    "火と進化",
+    "調理仮説",
+    "焼き目",
+    "アクリルアミド"
+  ],
+  "notes": "EP01 確定版（v4）。v3からの変更：理解しにくい「人が火を使う前からある（類人猿・チンパンジー実験）」のくだり（旧L052〜L056・旧SHOT_07・該当出典）を丸ごと省略し、新L052（霊夢）で調理仮説へ自然に接続。旧SHOT_08〜SHOT_11をSHOT_07〜SHOT_10へ連番詰め（全97行・10カット・出典4件）。v2〜v3までの変更を継承。確定版（v4）。課金API未実行。"
+}
