@@ -2,7 +2,9 @@ from __future__ import annotations
 
 import hashlib
 import json
+import math
 import os
+import re
 import subprocess
 import urllib.request
 from pathlib import Path
@@ -214,7 +216,7 @@ def trim_silence_pcm_wav(
 
 
 def normalize_wav_file(src_audio: Path, dst_wav: Path, target_lufs: float = -14.0) -> None:
-    """Trim leading/trailing silence safely, resample to 48kHz stereo WAV, and normalize loudness."""
+    """Trim leading/trailing silence safely, resample to 48kHz stereo WAV, and normalize loudness (2-pass linear)."""
     import tempfile
 
     dst_wav.parent.mkdir(parents=True, exist_ok=True)
@@ -229,6 +231,63 @@ def normalize_wav_file(src_audio: Path, dst_wav: Path, target_lufs: float = -14.
             trim_leading=True,
             trim_trailing=True,
         )
+
+        # Pass 1: measure loudness for linear 2-pass loudnorm (avoids dynamic pumping of background noise)
+        pass1_cmd = [
+            "ffmpeg",
+            "-y",
+            "-i",
+            str(trimmed_wav),
+            "-af",
+            f"highpass=f=20,loudnorm=I={target_lufs}:TP=-1.5:LRA=11:print_format=json",
+            "-f",
+            "null",
+            "-",
+        ]
+        pass1_res = subprocess.run(pass1_cmd, capture_output=True, text=True, check=False, timeout=60)
+        lin_filter: Optional[str] = None
+        if pass1_res.returncode == 0:
+            jm = re.search(r"\{[^{}]*\"input_i\"[^{}]*\}", pass1_res.stderr, re.S)
+            if jm:
+                try:
+                    stats = json.loads(jm.group(0))
+                    keys = ("input_i", "input_lra", "input_tp", "input_thresh", "target_offset")
+                    vals = {k: float(stats[k]) for k in keys}
+                    if all(math.isfinite(v) for v in vals.values()) and vals["input_i"] > -70.0:
+                        lin_filter = (
+                            f"highpass=f=20,"
+                            f"loudnorm=I={target_lufs}:TP=-1.5:LRA=11:linear=true:"
+                            f"measured_I={vals['input_i']}:measured_LRA={vals['input_lra']}:"
+                            f"measured_TP={vals['input_tp']}:measured_thresh={vals['input_thresh']}:"
+                            f"offset={vals['target_offset']},"
+                            f"afade=t=in:st=0:d=0.010"
+                        )
+                except (KeyError, ValueError, TypeError, json.JSONDecodeError):
+                    lin_filter = None
+
+        if lin_filter is not None:
+            pass2_cmd = [
+                "ffmpeg",
+                "-y",
+                "-v",
+                "error",
+                "-i",
+                str(trimmed_wav),
+                "-af",
+                lin_filter,
+                "-ar",
+                "48000",
+                "-ac",
+                "2",
+                "-c:a",
+                "pcm_s16le",
+                str(dst_wav),
+            ]
+            pass2_res = subprocess.run(pass2_cmd, capture_output=True, text=True, check=False, timeout=60)
+            if pass2_res.returncode == 0:
+                return
+
+        # Fallback: 1-pass loudnorm
         cmd = [
             "ffmpeg",
             "-y",

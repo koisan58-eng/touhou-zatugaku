@@ -36,7 +36,7 @@ speech_style:
     - ウェットな仲良し発言（「一緒に調べられて楽しいね」「頼りにしてるわ」等）
     - 初見視聴者が不快になるほどきつい・意地悪な言い回し
   expression_guidance: "neutral と smug を基本とし、surprised は本当に意外な山場（1セクション0〜1回程度）に限定。happy は軽く笑う・納得する場面にとどめる"
-  tts_style_guidance: "casual, dry, matter-of-fact, relaxed, lightly teasing, deadpan を軸にする（exaggerated 等の過剰な演技指示は避ける）"
+  tts_style_guidance: "Reimu_DryWitCool_D2（voice_type: prompted）は声本体にクール／ドライな演技が含まれるため、原則 tts_style: null（無指定）とする。dry / relaxed / thoughtful 等を二重送信すると F0 が約 70Hz 低下して低テンション化する。"
   value_triggers:
     attracted_to:
       - 省エネ・お得・生存コストの合理性
@@ -104,6 +104,7 @@ voice_gemini38:
   voice_id: voice_czgk4e74js58
   voice_type: prompted  # library | prompted
   display_name: Reimu_DryWitCool_D2
+  send_tts_style: false       # prompted ボイスへの二重演技（F0低下）を防止
   dsp:
     method: praat_change_gender
     pitch_floor_hz: 100.0
@@ -113,7 +114,7 @@ voice_gemini38:
     pitch_range_factor: 1.0
     formant_shift: 1.0        # フォルマント完全無加工（機械音低減）
     pre_gain_db: -3.0         # オーバーラップ加算クリッピング防止ヘッドルーム
-    speed: 1.00               # 基準話速（平均 8.62 mora/s active, 6.21 mora/s raw）
+    speed: 0.95               # 解説動画向けテンポ調整（1.00→0.95、EP01試聴反映）
     loudness_lufs: -14.0
 
 expressions:

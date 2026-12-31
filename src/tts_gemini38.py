@@ -33,6 +33,38 @@ def _pcm_or_wav_to_wav(raw_bytes: bytes, mime_type: str, dst_wav: Path) -> None:
         wf.writeframes(raw_bytes)
 
 
+def _resolve_effective_tts_style(tts_style: str | None, voice_cfg: dict[str, Any]) -> str | None:
+    """Resolve effective Gemini SpeechMetadata style, preventing double-acting on prompted voices."""
+    if not tts_style or not str(tts_style).strip():
+        return None
+    if voice_cfg.get("send_tts_style", True) is False:
+        return None
+    style = str(tts_style).strip()
+    blocked = {
+        str(s).strip().lower()
+        for s in (voice_cfg.get("blocked_tts_styles") or [])
+        if str(s).strip()
+    }
+    if style.lower() in blocked:
+        return None
+    return style
+
+
+def _build_cleanup_filters(dsp_cfg: dict[str, Any]) -> list[str]:
+    """Build optional pre-tempo cleanup filters (highpass, afftdn, highshelf)."""
+    filters: list[str] = []
+    if dsp_cfg.get("highpass_hz"):
+        filters.append(f"highpass=f={float(dsp_cfg['highpass_hz']):g}")
+    if dsp_cfg.get("denoise_afftdn") and str(dsp_cfg["denoise_afftdn"]).strip():
+        filters.append(f"afftdn={str(dsp_cfg['denoise_afftdn']).strip()}")
+    if dsp_cfg.get("highshelf_hz") and dsp_cfg.get("highshelf_db") is not None:
+        w = float(dsp_cfg.get("highshelf_width", 0.7))
+        filters.append(
+            f"highshelf=f={float(dsp_cfg['highshelf_hz']):g}:g={float(dsp_cfg['highshelf_db']):g}:w={w:g}"
+        )
+    return filters
+
+
 def _line_raw_cache_key(model_name: str, voice_id: str, spoken_text: str, tts_style: str | None) -> str:
     payload = json.dumps(
         {
@@ -78,6 +110,7 @@ def apply_character_dsp(raw_wav: Path, dst_wav: Path, dsp_cfg: dict[str, Any]) -
     pre_gain_db = float(dsp_cfg.get("pre_gain_db", 0.0))
     speed = float(dsp_cfg.get("speed", 1.0))
     loudness_lufs = float(dsp_cfg.get("loudness_lufs", -14.0))
+    cleanup_filters = _build_cleanup_filters(dsp_cfg)
 
     with tempfile.TemporaryDirectory(prefix="gemini38_dsp_") as tmpdir:
         tmp_p = Path(tmpdir)
@@ -86,7 +119,13 @@ def apply_character_dsp(raw_wav: Path, dst_wav: Path, dsp_cfg: dict[str, Any]) -
         if method == "praat_change_gender":
             import parselmouth
 
-            snd = parselmouth.Sound(str(raw_wav))
+            praat_input = raw_wav
+            if cleanup_filters:
+                cleaned_wav = tmp_p / "cleaned_in.wav"
+                _run_ffmpeg_filters(raw_wav, cleaned_wav, cleanup_filters)
+                praat_input = cleaned_wav
+
+            snd = parselmouth.Sound(str(praat_input))
             if abs(pre_gain_db) > 1e-4:
                 gain = 10.0 ** (pre_gain_db / 20.0)
                 snd.values = snd.values * gain
@@ -137,7 +176,7 @@ def apply_character_dsp(raw_wav: Path, dst_wav: Path, dsp_cfg: dict[str, Any]) -
                 _run_ffmpeg_filters(praat_wav, sped_wav, atempo_filters)
                 src_for_norm = sped_wav
         else:
-            filters: list[str] = []
+            filters: list[str] = list(cleanup_filters)
             if abs(pre_gain_db) > 1e-4:
                 filters.append(f"volume={pre_gain_db:.3f}dB")
             filters.extend(_build_atempo_chain(speed))
@@ -181,6 +220,7 @@ def synthesize_script_gemini38(
     reprocess_dsp_only: bool = False,
     min_request_interval_sec: float = 6.8,
     max_429_retries: int = 2,
+    max_retry_wait_sec: float = 120.0,
 ) -> dict[str, Any]:
     """Synthesize dialogue WAVs via Gemini 3.8 Flash TTS with raw WAV cache, rate pacing, and per-character DSP."""
     proj = load_project_config()
@@ -254,7 +294,8 @@ def synthesize_script_gemini38(
         voice_id = str(vcfg["voice_id"])
         dsp_cfg = vcfg.get("dsp") or {}
         spoken_text = (line.tts_text or line.text).strip()
-        key = _line_raw_cache_key(model_name, voice_id, spoken_text, line.tts_style)
+        effective_style = _resolve_effective_tts_style(line.tts_style, vcfg)
+        key = _line_raw_cache_key(model_name, voice_id, spoken_text, effective_style)
         raw_wav = raw_cache_dir / f"{key}.wav"
         target_wav = out_path / f"{line.line_id}.wav"
 
@@ -267,7 +308,9 @@ def synthesize_script_gemini38(
             )
         else:
             assert client is not None and types_mod is not None
-            speech_meta = types_mod.SpeechMetadata(style=line.tts_style) if line.tts_style else None
+            speech_meta = (
+                types_mod.SpeechMetadata(style=effective_style) if effective_style else None
+            )
             part = types_mod.Part(text=spoken_text, speech_metadata=speech_meta)
 
             resp = None
@@ -295,6 +338,8 @@ def synthesize_script_gemini38(
                     is_rate_limit = "429" in err_msg or "RESOURCE_EXHAUSTED" in err_msg
                     if is_rate_limit and attempt < max_429_retries:
                         wait_sec = _parse_retry_delay_sec(err_msg)
+                        if wait_sec > max_retry_wait_sec:
+                            raise
                         time.sleep(wait_sec)
                         continue
                     raise

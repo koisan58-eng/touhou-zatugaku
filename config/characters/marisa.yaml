@@ -37,7 +37,7 @@ speech_style:
     - 「〜のくせに」「ナメるな」「ヤバすぎる」「は？」など荒い・乱暴な表現や、初見視聴者が不快になるきつい言い回し
     - ウェットな仲良し発言（「一緒に調べられて楽しいね」「頼りにしてるわ」等）
   expression_guidance: "neutral と smug を基本とし、surprised は本当に意外な山場（1セクション0〜1回程度）に限定。happy は軽く笑う・納得する場面にとどめる"
-  tts_style_guidance: "casual, dry, matter-of-fact, relaxed, lightly teasing, deadpan を軸にする（enthusiastic host, game-show, exaggerated 等は避ける）"
+  tts_style_guidance: "Marisa_T5_RemixCalm15_b（voice_type: prompted）は新規台本では原則 tts_style: null（無指定）とする。特に dry / deadpan / thoughtful は二重演技でピッチが大きく沈むため禁止（blocked_tts_styles で送信遮断）。"
   value_triggers:
     attracted_to:
       - 科学的なメカニズム・化学反応・生理作用の巧みさ
@@ -102,13 +102,19 @@ voice_gemini38:
   voice_type: prompted  # library | prompted (remixed from ja-jp-training-5)
   display_name: Marisa_T5_RemixCalm15_b
   base_voice: ja-jp-training-5
+  blocked_tts_styles: ["dry", "deadpan", "thoughtful"]  # 二重演技によるピッチ低下を遮断（EP01既存キャッシュ互換）
   dsp:
     method: ffmpeg_atempo_only
     target_pitch_hz: null     # ネイティブ約266.4Hz（ピッチ無加工）
     pitch_range_factor: 1.0   # ネイティブ約11.78st（抑揚無加工）
     formant_shift: 1.0        # フォルマント完全無加工
+    highpass_hz: 80           # 低域ランブル低減（テンポ処理前）
+    denoise_afftdn: "nr=12:nf=-38:tn=1"  # 軽めのスペクトルノイズ低減（背景ヒス抑制）
+    highshelf_hz: 7500        # 軽めの高域ヒス整音
+    highshelf_db: -3.0
+    highshelf_width: 0.7
     pre_gain_db: -1.0         # テンポ調整時のクリッピング防止ヘッドルーム
-    speed: 1.08               # 解説テンポ向上のため1.08x確定（8.43→9.10 m/s active, 6.02→6.50 m/s raw）
+    speed: 0.96               # 解説動画向けテンポ調整（1.08→0.96、EP01試聴反映）
     loudness_lufs: -14.0
 
 expressions:
