@@ -38,7 +38,7 @@ speech_style:
     - 単なる天然ボケで終わり、大人の余裕や知性・洞察力が消える展開
     - 早口・乱暴な表現や、司会・クイズ番組風のわざとらしい掛け合い
   expression_guidance: "happy / neutral / smug を中心に穏やかに保つ。troubled や surprised は滅多に出さず、常に大人の余裕を感じさせる"
-  tts_style_guidance: "calm, gentle, unhurried, poised, low-key warmth, subtly perceptive, lightly teasing を軸にする（テンションは低め〜穏やか。騒がしい演技や enthusiastic host / exaggerated は避ける）"
+  tts_style_guidance: "Gemini 3.8 の prompted ボイスは声自体に演技が組み込まれているため、二重演技によるピッチ低下防止のため新規台本では原則 tts_style: null（無指定）とする（設計参考：calm, gentle, unhurried, poised, low-key warmth, subtly perceptive, lightly teasing / enthusiastic host, exaggerated 回避）。"
   tts_reading_rules:
     妖夢: ようむ
     白玉楼: はくぎょくろう
@@ -119,6 +119,7 @@ voice_gemini38:
   voice_id: voice_adwcn6nfcn6p
   voice_type: prompted
   display_name: Yuyuko_E20_BreezyInsight_D1
+  send_tts_style: false       # prompted ボイスへの二重演技（ピッチ低下）を防止
   dsp:
     method: ffmpeg_atempo_only
     target_pitch_hz: null     # ネイティブ平均約191.6Hz（ピッチ無加工・機械音防止）

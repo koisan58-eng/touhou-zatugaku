@@ -647,6 +647,7 @@ def test_gemini38_tts_dry_run_and_offline_dsp(tmp_path: Path, capsys) -> None:
     from src.renderer import get_audio_duration
     from src.tts_gemini38 import (
         _line_raw_cache_key,
+        _resolve_effective_tts_style,
         apply_character_dsp,
         synthesize_script_gemini38,
     )
@@ -685,6 +686,16 @@ def test_gemini38_tts_dry_run_and_offline_dsp(tmp_path: Path, capsys) -> None:
         wf.writeframes(pcm.tobytes())
 
     cast = load_cast_configs(["marisa", "reimu", "yuyuko", "youmu"])
+    # Anti-double-style rules for prompted voices
+    assert _resolve_effective_tts_style("dry", cast["reimu"]["voice_gemini38"]) is None
+    assert _resolve_effective_tts_style("relaxed", cast["reimu"]["voice_gemini38"]) is None
+    assert _resolve_effective_tts_style("deadpan", cast["marisa"]["voice_gemini38"]) is None
+    assert _resolve_effective_tts_style("dry", cast["marisa"]["voice_gemini38"]) is None
+    assert _resolve_effective_tts_style("thoughtful", cast["marisa"]["voice_gemini38"]) is None
+    assert _resolve_effective_tts_style("casual", cast["marisa"]["voice_gemini38"]) == "casual"
+    assert _resolve_effective_tts_style("polite", cast["youmu"]["voice_gemini38"]) is None
+    assert _resolve_effective_tts_style("calm", cast["yuyuko"]["voice_gemini38"]) is None
+
     reimu_out = tmp_path / "reimu_dsp.wav"
     apply_character_dsp(raw_wav, reimu_out, cast["reimu"]["voice_gemini38"]["dsp"])
     with wave.open(str(reimu_out), "rb") as wf:
@@ -695,13 +706,15 @@ def test_gemini38_tts_dry_run_and_offline_dsp(tmp_path: Path, capsys) -> None:
     assert voiced_r.size > 0
     med_r = float(np.median(voiced_r))
     assert 288.0 <= med_r <= 302.0, f"Expected reimu +5% shift (~294 Hz), got {med_r:.1f} Hz"
+    dur_r = get_audio_duration(reimu_out)
+    assert 0.98 <= dur_r <= 1.14, f"Expected reimu 0.95x duration (~1.053s), got {dur_r:.3f}s"
 
     marisa_out = tmp_path / "marisa_dsp.wav"
     apply_character_dsp(raw_wav, marisa_out, cast["marisa"]["voice_gemini38"]["dsp"])
     with wave.open(str(marisa_out), "rb") as wf:
         assert wf.getframerate() == 48000 and wf.getnchannels() == 2
     dur_m = get_audio_duration(marisa_out)
-    assert 0.86 <= dur_m <= 0.98, f"Expected marisa 1.08x duration (~0.926s), got {dur_m:.3f}s"
+    assert 0.98 <= dur_m <= 1.12, f"Expected marisa 0.96x duration (~1.042s), got {dur_m:.3f}s"
 
     for cid in ("yuyuko", "youmu"):
         native_out = tmp_path / f"{cid}_dsp.wav"
@@ -717,11 +730,12 @@ def test_gemini38_tts_dry_run_and_offline_dsp(tmp_path: Path, capsys) -> None:
     mini_script = EpisodeScript.model_validate(mini_data)
     model_name = load_project_config()["models"]["gemini_tts_model"]
     line0 = mini_script.lines[0]
+    eff_style0 = _resolve_effective_tts_style(line0.tts_style, cast[line0.speaker]["voice_gemini38"])
     key0 = _line_raw_cache_key(
         model_name,
         cast[line0.speaker]["voice_gemini38"]["voice_id"],
         (line0.tts_text or line0.text).strip(),
-        line0.tts_style,
+        eff_style0,
     )
     out_reproc = tmp_path / "reproc_audio"
     cache_dir = out_reproc / "_cache_raw"
@@ -943,6 +957,33 @@ def test_category_a_improvements(tmp_path: Path, monkeypatch) -> None:
     assert res_tts["api_calls"] == 2
     assert call_log["n"] == 3
     assert any(abs(s - 15.0) < 0.01 for s in sleep_calls), f"Expected 15s 429 backoff in {sleep_calls}"
+
+    # Verify long retryDelay (> max_retry_wait_sec) aborts immediately without sleeping
+    long_sleep_calls: list[float] = []
+    monkeypatch.setattr("src.tts_gemini38.time.sleep", lambda sec: long_sleep_calls.append(float(sec)))
+
+    class _LongWaitModels:
+        def generate_content(self, **kwargs):
+            raise RuntimeError("429 RESOURCE_EXHAUSTED retryDelay': '59187s'")
+
+    class _LongWaitClient:
+        def __init__(self, **kwargs):
+            self.models = _LongWaitModels()
+
+    monkeypatch.setattr(fake_genai, "Client", _LongWaitClient)
+    try:
+        synthesize_script_gemini38(
+            mini_s,
+            tmp_path / "mock_tts_long",
+            execute=True,
+            min_request_interval_sec=5.0,
+            max_429_retries=2,
+            max_retry_wait_sec=120.0,
+        )
+        raise AssertionError("Expected RuntimeError for retryDelay exceeding max_retry_wait_sec")
+    except RuntimeError as exc:
+        assert "59187s" in str(exc)
+    assert long_sleep_calls == [], f"Should not sleep on long retryDelay, got {long_sleep_calls}"
 
     # A-2: Deadlock-free silence trim + loudnorm + micro-fades on a 9s clip & SE postprocess
     long_wav = tmp_path / "long_9s.wav"

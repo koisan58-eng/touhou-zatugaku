@@ -40,7 +40,7 @@ speech_style:
     - 司会・クイズ番組風のわざとらしい掛け合い（「紹介しよう！」「ブブー！」等）
     - 診断・治療・服薬中止を断定する表現（医療アドバイスに踏み込まない）
   expression_guidance: "neutral を基本に、進行時は誠実・真面目、困惑や控えめな訂正には troubled、からかわれた軽い反発や感心には surprised（控えめ）、食文化や納得の話題では happy / eating を使う"
-  tts_style_guidance: "polite, earnest, composed, respectful, sincere を基本とし、ツッコミ時は語気を強めすぎず mildly perplexed, gentle sigh, restrained polite pushback の範囲に収める（shout, loud, exaggerated, overly frantic は避ける）"
+  tts_style_guidance: "Gemini 3.8 の prompted ボイスは声自体に演技が組み込まれているため、二重演技によるピッチ低下防止のため新規台本では原則 tts_style: null（無指定）とする（設計参考：polite, earnest, composed, respectful, sincere / shout, loud, exaggerated, overly frantic 回避）。"
   tts_reading_rules:
     幽々子様: ゆゆこさま  # 必須統一（ゆゆさま／ゆうゆうこさま誤読防止）
     白玉楼: はくぎょくろう
@@ -126,6 +126,7 @@ voice_gemini38:
   voice_id: voice_99t8slxvb3ts
   voice_type: prompted
   display_name: Youmu_EarnestAttendant_A
+  send_tts_style: false       # prompted ボイスへの二重演技（ピッチ低下）を防止
   dsp:
     method: ffmpeg_atempo_only
     target_pitch_hz: null     # ネイティブ平均約309.4Hz（ピッチ無加工・機械音防止）
