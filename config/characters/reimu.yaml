@@ -36,7 +36,7 @@ speech_style:
     - ウェットな仲良し発言（「一緒に調べられて楽しいね」「頼りにしてるわ」等）
     - 初見視聴者が不快になるほどきつい・意地悪な言い回し
   expression_guidance: "neutral と smug を基本とし、surprised は本当に意外な山場（1セクション0〜1回程度）に限定。happy は軽く笑う・納得する場面にとどめる"
-  tts_style_guidance: "casual, dry, matter-of-fact, relaxed, lightly teasing, deadpan を軸にする（exaggerated 等の過剰な演技指示は避ける）"
+  tts_style_guidance: "Reimu_C1_D2_Up6（voice_type: prompted）は声本体にクール／ドライな演技が含まれるため、原則 tts_style: null（無指定）とする。dry / relaxed / thoughtful 等を二重送信するとピッチ低下・低テンション化するため send_tts_style: false で送信を遮断する。"
   value_triggers:
     attracted_to:
       - 省エネ・お得・生存コストの合理性
