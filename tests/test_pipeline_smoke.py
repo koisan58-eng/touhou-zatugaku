@@ -657,7 +657,7 @@ def test_gemini38_tts_dry_run_and_offline_dsp(tmp_path: Path, capsys) -> None:
     assert cli_main(["validate"]) == 0
     val_out = json.loads(capsys.readouterr().out)
     assert val_out["gemini38_voices"]["marisa"]["voice_id"] == "voice_vx0s6abcorjt"
-    assert val_out["gemini38_voices"]["reimu"]["voice_id"] == "voice_czgk4e74js58"
+    assert val_out["gemini38_voices"]["reimu"]["voice_id"] == "voice_ix5o7z77myxj"
     assert val_out["gemini38_voices"]["yuyuko"]["voice_id"] == "voice_adwcn6nfcn6p"
     assert val_out["gemini38_voices"]["youmu"]["voice_id"] == "voice_99t8slxvb3ts"
 
@@ -671,7 +671,7 @@ def test_gemini38_tts_dry_run_and_offline_dsp(tmp_path: Path, capsys) -> None:
     assert dry_out["dry_run"] is True
     assert dry_out["provider"] == "gemini_3_8_tts"
     assert dry_out["voices"]["marisa"]["voice_id"] == "voice_vx0s6abcorjt"
-    assert dry_out["voices"]["reimu"]["voice_id"] == "voice_czgk4e74js58"
+    assert dry_out["voices"]["reimu"]["voice_id"] == "voice_ix5o7z77myxj"
 
     # 3. Create synthetic 24kHz mono harmonic voiced tone at 280 Hz (1.0s)
     rate = 24000
@@ -686,6 +686,9 @@ def test_gemini38_tts_dry_run_and_offline_dsp(tmp_path: Path, capsys) -> None:
         wf.writeframes(pcm.tobytes())
 
     cast = load_cast_configs(["marisa", "reimu", "yuyuko", "youmu"])
+    assert cast["reimu"]["voice_gemini38_archived"]["voice_id"] == "voice_czgk4e74js58"
+    assert cast["reimu"]["voice_gemini38"]["dsp"]["method"] == "ffmpeg_atempo_only"
+    assert cast["reimu"]["voice_gemini38"]["dsp"]["speed"] == 0.95
     # Anti-double-style rules for prompted voices
     assert _resolve_effective_tts_style("dry", cast["reimu"]["voice_gemini38"]) is None
     assert _resolve_effective_tts_style("relaxed", cast["reimu"]["voice_gemini38"]) is None
@@ -705,9 +708,30 @@ def test_gemini38_tts_dry_run_and_offline_dsp(tmp_path: Path, capsys) -> None:
     voiced_r = freqs_r[freqs_r > 0.0]
     assert voiced_r.size > 0
     med_r = float(np.median(voiced_r))
-    assert 288.0 <= med_r <= 302.0, f"Expected reimu +5% shift (~294 Hz), got {med_r:.1f} Hz"
+    assert 272.0 <= med_r <= 288.0, f"Expected reimu unshifted pitch (~280 Hz), got {med_r:.1f} Hz"
     dur_r = get_audio_duration(reimu_out)
     assert 0.98 <= dur_r <= 1.14, f"Expected reimu 0.95x duration (~1.053s), got {dur_r:.3f}s"
+
+    # Keep explicit regression coverage for praat_change_gender DSP path
+    praat_cfg = {
+        "method": "praat_change_gender",
+        "pitch_floor_hz": 100.0,
+        "pitch_ceiling_hz": 600.0,
+        "pitch_scale": 1.050,
+        "pitch_range_factor": 1.0,
+        "formant_shift": 1.0,
+        "pre_gain_db": -3.0,
+        "speed": 1.0,
+        "loudness_lufs": -14.0,
+    }
+    praat_out = tmp_path / "praat_regression.wav"
+    apply_character_dsp(raw_wav, praat_out, praat_cfg)
+    snd_p = parselmouth.Sound(str(praat_out)).convert_to_mono()
+    freqs_p = snd_p.to_pitch(pitch_floor=100.0, pitch_ceiling=600.0).selected_array["frequency"]
+    voiced_p = freqs_p[freqs_p > 0.0]
+    assert voiced_p.size > 0
+    med_p = float(np.median(voiced_p))
+    assert 288.0 <= med_p <= 302.0, f"Expected praat +5% shift (~294 Hz), got {med_p:.1f} Hz"
 
     marisa_out = tmp_path / "marisa_dsp.wav"
     apply_character_dsp(raw_wav, marisa_out, cast["marisa"]["voice_gemini38"]["dsp"])
