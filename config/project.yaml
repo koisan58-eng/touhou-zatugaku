@@ -123,6 +123,7 @@ drive:
     characters_id: "1se91EeX2_nyK994vhnUVpHEksIne2tp2"
     characters_reimu_id: "1Cdlr59zxNa4OK3tmeq4CA8xbab9cqJY4"
     reimu_matsu_v1_id: "1tICQ_s8l6KvQtW-4xlJUfbCXFzx8jKmB"
+    reimu_voice_nopraat_v1_id: "1Yi5Kuvb6jqX5qSaQJ85gUr4XwtY1TjK3"
     characters_marisa_id: "1aet8eotJ4AUdIayx4yebvErZ37mFiCBx"
     marisa_matsu_v1_id: "16gyzbeNjryyxGi9wkgLcgb0_iCNtyndr"
     characters_yuyuko_id: "16EfqHpApQOPZjDZx5Tl9RH4Rtvd31uHK"
@@ -135,6 +136,7 @@ drive:
     templates_id: "1mJS_WKTHJVAFmfG8El5uftLwhts5yb1M"
     footage_root_id: "1Db0Hqzv6WL29uJcA-JDAEbkcT8ZaY382"
     production_root_id: "1qELWyRik9VFhKOA4fFuHBVvhI7elEcAW"
+    production_ep01_id: "1ah36ePHKS5TL3KhXhHgZGd40ePz37Frw"
     archive_root_id: "1G2bTqdt3y_sOrPwcHbulxhOqeD-4xO1V"
 
 video_spec:
