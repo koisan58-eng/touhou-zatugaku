@@ -97,23 +97,32 @@ voice:
   sample_text: >
     ふうん、トーストのこんがりした香りがただの焦げじゃないのね。生き物が生き残るための合図だったなんて、案外合理的じゃない。
 
-# 本採用パイプライン確定値（移行済み・絶対に変更／削除しない）
+# アーカイブ保持（削除・再作成禁止・旧 Gemini 3.8 Praat併用版／新ボイスのベース元）
+voice_gemini38_archived:
+  provider: gemini_3_8_tts
+  model: gemini-3.8-flash-tts
+  archived: true
+  voice_id: voice_czgk4e74js58
+  voice_type: prompted
+  display_name: Reimu_DryWitCool_D2
+  note: "旧Praat加工（pitch_scale: 1.050）併用版。voice_ix5o7z77myxj のベースボイスでありAPI上でも削除禁止。"
+
+# 本採用パイプライン確定値（Praat不使用・完全ネイティブ音質・絶対に変更／削除しない）
 voice_gemini38:
   provider: gemini_3_8_tts
   model: gemini-3.8-flash-tts
-  voice_id: voice_czgk4e74js58
-  voice_type: prompted  # library | prompted
-  display_name: Reimu_DryWitCool_D2
+  voice_id: voice_ix5o7z77myxj
+  voice_type: prompted  # library | prompted (remixed from voice_czgk4e74js58)
+  display_name: Reimu_C1_D2_Up6
+  base_voice: voice_czgk4e74js58
+  send_tts_style: false       # prompted ボイスへの二重演技（ピッチ低下）を防止
   dsp:
-    method: praat_change_gender
-    pitch_floor_hz: 100.0
-    pitch_ceiling_hz: 600.0
-    pitch_scale: 1.050        # D2平均 285.7Hz → 約298.7Hz（均一+5.0%・抑揚維持）
-    target_pitch_hz: 298.7    # 実測3行平均（行別一律固定ではなく pitch_scale 乗算推奨）
-    pitch_range_factor: 1.0
-    formant_shift: 1.0        # フォルマント完全無加工（機械音低減）
-    pre_gain_db: -3.0         # オーバーラップ加算クリッピング防止ヘッドルーム
-    speed: 1.00               # 基準話速（平均 8.62 mora/s active, 6.21 mora/s raw）
+    method: ffmpeg_atempo_only
+    target_pitch_hz: null     # ネイティブ中央値約233.4Hz（ピッチ無加工・Praat不使用）
+    pitch_range_factor: 1.0   # ネイティブ約15.26st（抑揚無加工）
+    formant_shift: 1.0        # フォルマント完全無加工
+    pre_gain_db: -1.0         # テンポ調整時のクリッピング防止ヘッドルーム
+    speed: 0.95               # 解説動画向けテンポ調整（PR #2同等・試聴確定値）
     loudness_lufs: -14.0
 
 expressions:

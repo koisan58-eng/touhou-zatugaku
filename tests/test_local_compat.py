@@ -79,7 +79,7 @@ def test_migrated_channel_and_character_configs() -> None:
 
     folders = proj["drive"]["folders"]
     expected_voices = {
-        "reimu": "voice_czgk4e74js58",
+        "reimu": "voice_ix5o7z77myxj",
         "marisa": "voice_vx0s6abcorjt",
         "yuyuko": "voice_adwcn6nfcn6p",
         "youmu": "voice_99t8slxvb3ts",
